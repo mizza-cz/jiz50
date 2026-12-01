@@ -142,7 +142,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 0 12px;
+  padding: 0 10px;
   border: 0;
   background: transparent;
   color: var(--text-inverse-secondary);
@@ -154,6 +154,10 @@
   white-space: nowrap;
   cursor: pointer;
   transition: color 0.25s ease;
+
+  @include media-breakpoint-only(xl) {
+    padding: 0 4px;
+  }
   &::before {
     content: "";
     flex: 0 0 20px;

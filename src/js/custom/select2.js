@@ -42,10 +42,7 @@ if (
      * Multiple Select2 nemá vlastní arrow.
      * Přidáme stejnou strukturu jako používá single select.
      */
-    if (
-      isMultiple &&
-      !selection.find(".select2-selection__arrow").length
-    ) {
+    if (isMultiple && !selection.find(".select2-selection__arrow").length) {
       selection.append(`
         <span
           class="select2-selection__arrow"
@@ -64,9 +61,7 @@ if (
      * Inline input necháme kvůli placeholderu,
      * ale vyhledávání probíhá až v dropdownu.
      */
-    const selectionSearch = select2Container.find(
-      ".select2-search__field"
-    );
+    const selectionSearch = select2Container.find(".select2-search__field");
 
     selectionSearch.attr("readonly", true);
 
@@ -82,33 +77,36 @@ if (
         return;
       }
 
-      let searchWrap = dropdown.querySelector(
-        ".customSelectDropdownSearch"
-      );
+      let searchWrap = dropdown.querySelector(".customSelectDropdownSearch");
 
       if (!searchWrap) {
         searchWrap = document.createElement("div");
         searchWrap.className = "customSelectDropdownSearch";
 
+        const searchField = document.createElement("div");
+        searchField.className = "customSelectDropdownSearch__field";
+
+        const searchIcon = document.createElement("span");
+        searchIcon.className = "customSelectDropdownSearch__icon";
+
         const searchInput = document.createElement("input");
 
         searchInput.type = "search";
-        searchInput.className =
-          "customSelectDropdownSearch__input";
+        searchInput.className = "customSelectDropdownSearch__input";
 
         searchInput.autocomplete = "off";
 
         searchInput.placeholder =
           select.data("search-placeholder") ||
           select.data("placeholder") ||
-          "Začněte psát jméno";
+          "Začněte psát";
 
-        searchWrap.appendChild(searchInput);
+        searchField.appendChild(searchIcon);
+        searchField.appendChild(searchInput);
 
-        dropdown.insertBefore(
-          searchWrap,
-          dropdown.firstChild
-        );
+        searchWrap.appendChild(searchField);
+
+        dropdown.insertBefore(searchWrap, dropdown.firstChild);
 
         searchInput.addEventListener("input", function () {
           const select2 = select.data("select2");
