@@ -565,20 +565,17 @@
 
 .startListFilter__footer {
   position: absolute;
-
   right: 0;
-  bottom: 0;
+  bottom: 24px;
   left: 0;
-
-  padding: 8px;
-
-  background: var(--color-white);
-
-  box-shadow: 0 -4px 16px rgba(0, 32, 55, 0.08);
 }
 
 .startListFilter__submit {
-  width: 100%;
-
   justify-content: center;
+  display: flex;
+  margin: 0 auto;
+  background: var(--color-light-gray);
+  .button-primary__arrow {
+    background: var(--color-light-gray) !important;
+  }
 }
