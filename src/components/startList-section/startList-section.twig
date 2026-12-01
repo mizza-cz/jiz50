@@ -1,7 +1,9 @@
 <section class="startList">
   <div class="container">
+    {# DESKTOP #}
+
     <form
-      class="d-flex flex-wrap align-items-center position-relative gap-md-3 gap-2 mb-3"
+      class="d-lg-flex d-none flex-wrap align-items-center position-relative gap-md-3 gap-2 mb-3"
     >
       <div class="formSelect formSelect--multiple">
         <select
@@ -18,6 +20,7 @@
           <option value="5">Lukáš Procházka</option>
         </select>
       </div>
+
       <div class="formSelect formSelect--multiple">
         <select
           class="js-select"
@@ -41,8 +44,132 @@
         </select>
       </div>
     </form>
+
+    {# MOBILE #}
+
+    <div class="startList__mobile d-lg-none">
+      <div class="startList__mobileTop">
+        <form class="startList__mobileSearch">
+          <button
+            class="startList__mobileSearchButton"
+            type="submit"
+            aria-label="Hledat závodníka"
+          >
+            <img
+              src="images/ico/search-primary.svg"
+              width="20"
+              height="20"
+              alt=""
+            />
+          </button>
+
+          <input
+            type="search"
+            name="player-mobile"
+            placeholder="Hledat závodníka"
+          />
+        </form>
+
+        <button
+          class="startList__filterButton js-startlist-filter"
+          type="button"
+          aria-expanded="false"
+          aria-controls="startlist-mobile-filter"
+          aria-label="Otevřít filtr"
+        >
+          <img src="images/ico/filter.svg" width="24" height="24" alt="" />
+        </button>
+      </div>
+
+      <div
+        class="startListFilter js-startlist-mobile-filter"
+        id="startlist-mobile-filter"
+        aria-hidden="true"
+      >
+        <div class="startListFilter__header">
+          <strong>Filtr</strong>
+
+          <button
+            class="startListFilter__close js-startlist-filter-close"
+            type="button"
+            aria-label="Zavřít filtr"
+          >
+            {% include "@images/close.svg" %}
+          </button>
+        </div>
+
+        <form class="startListFilter__form">
+          <div class="startListFilter__body">
+            <div class="startListFilter__group">
+              <h3 class="startListFilter__title">Závod</h3>
+
+              <div class="startListFilter__options">
+                <label class="startListFilter__radio">
+                  <input type="radio" name="race-mobile" value="all" checked />
+                  <span></span>
+                  Všechny závody
+                </label>
+
+                <label class="startListFilter__radio">
+                  <input type="radio" name="race-mobile" value="j50" />
+                  <span></span>
+                  ČEZ Jizerská 50
+                </label>
+
+                <label class="startListFilter__radio">
+                  <input type="radio" name="race-mobile" value="j25" />
+                  <span></span>
+                  Jizerská 25
+                </label>
+
+                <label class="startListFilter__radio">
+                  <input type="radio" name="race-mobile" value="j10" />
+                  <span></span>
+                  Jizerská 10
+                </label>
+
+                <label class="startListFilter__radio">
+                  <input type="radio" name="race-mobile" value="relay" />
+                  <span></span>
+                  Firemní štafeta
+                </label>
+              </div>
+            </div>
+
+            <div class="startListFilter__group">
+              <h3 class="startListFilter__title">Klub</h3>
+
+              <div class="startListFilter__search">
+                <img
+                  src="images/ico/search-primary.svg"
+                  width="20"
+                  height="20"
+                  alt=""
+                />
+
+                <input
+                  type="search"
+                  name="club-mobile"
+                  placeholder="Hledat podle klubu"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="startListFilter__footer">
+            <button
+              class="button-primary startListFilter__submit"
+              type="submit"
+            >
+              Zobrazit výsledky
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
     <div class="o-content mb-lg-18 mb-12">
-      <table class="">
+      <table>
         <thead>
           <tr>
             <th>Vlna</th>
@@ -83,6 +210,7 @@
         </tbody>
       </table>
     </div>
+
     <div class="d-flex justify-content-center">
       <button class="button-secondary">Načíst další</button>
     </div>

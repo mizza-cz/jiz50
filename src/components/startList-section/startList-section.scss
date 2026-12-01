@@ -1,6 +1,7 @@
 .startList {
   padding-top: 32px;
   margin-bottom: 72px;
+
   @include media-breakpoint-down(lg) {
     margin-bottom: 40px;
     padding-top: 5rem;
@@ -222,4 +223,362 @@
 
     transform: translateY(-50%);
   }
+}
+
+/* =========================================
+   NEW MOBILE FILTER
+   ========================================= */
+
+.startList__mobileTop {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  margin-bottom: 12px;
+
+  .formSelect {
+    min-width: 0;
+  }
+
+  .formSelect--multiple {
+    flex: 1;
+  }
+}
+
+.startList__mobileSearch {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 8px;
+
+  height: 42px;
+  padding: 0 12px;
+
+  border: 1px solid var(--border-dark-hover);
+  border-radius: 8px;
+
+  background: var(--color-white);
+
+  &:focus-within {
+    border-color: var(--color-accent);
+  }
+
+  input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+
+    border: 0;
+    outline: 0;
+
+    background: transparent;
+    color: var(--color-primary);
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+
+    &::placeholder {
+      color: var(--text-secondary);
+      opacity: 1;
+    }
+  }
+}
+
+.startList__mobileSearchButton {
+  display: flex;
+  flex: 0 0 20px;
+  align-items: center;
+  justify-content: center;
+
+  width: 20px;
+  height: 20px;
+  padding: 0;
+
+  border: 0;
+  background: transparent;
+
+  cursor: pointer;
+
+  img {
+    display: block;
+
+    width: 20px;
+    height: 20px;
+  }
+}
+/* =========================================
+   FILTER PANEL
+   ========================================= */
+
+.startListFilter {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  height: 100%;
+
+  background: var(--color-white);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateX(100%);
+
+  transition: transform 0.3s ease, opacity 0.2s ease, visibility 0.3s ease;
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateX(0);
+  }
+}
+
+/* =========================================
+   FILTER HEADER
+   ========================================= */
+
+.startListFilter__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex: 0 0 auto;
+
+  min-height: 50px;
+  padding: 0 8px;
+
+  border-radius: 0 0 14px 0;
+
+  background: var(--color-primary);
+  color: var(--color-white);
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.startListFilter__close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+  padding: 0;
+
+  border: 0;
+
+  background: transparent;
+  color: var(--color-white);
+
+  cursor: pointer;
+
+  svg {
+    display: block;
+
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* =========================================
+   FILTER FORM
+   ========================================= */
+
+.startListFilter__form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  min-height: 0;
+}
+
+.startListFilter__body {
+  flex: 1;
+
+  padding: 18px 8px 90px;
+
+  overflow-y: auto;
+}
+
+.startListFilter__group {
+  padding: 0 6px 18px;
+
+  border-bottom: 1px solid var(--border-dark-hover);
+
+  & + & {
+    padding-top: 16px;
+  }
+
+  &:last-child {
+    border-bottom: 0;
+  }
+}
+
+.startListFilter__title {
+  margin-bottom: 16px;
+
+  color: var(--color-primary);
+
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* =========================================
+   RADIO
+   ========================================= */
+
+.startListFilter__options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.startListFilter__radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--color-primary);
+
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+
+  cursor: pointer;
+
+  input {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    opacity: 0;
+
+    pointer-events: none;
+  }
+
+  > span {
+    position: relative;
+
+    flex: 0 0 17px;
+
+    width: 17px;
+    height: 17px;
+
+    border: 1px solid var(--border-dark);
+    border-radius: 50%;
+
+    background: var(--color-white);
+  }
+
+  input:checked + span {
+    border-color: var(--color-primary);
+
+    &::after {
+      content: "";
+
+      position: absolute;
+      inset: 3px;
+
+      border-radius: 50%;
+
+      background: var(--color-primary);
+    }
+  }
+}
+
+/* =========================================
+   CLUB SEARCH
+   ========================================= */
+
+.startListFilter__search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+
+  border: 1px solid var(--border-dark-hover);
+  border-radius: 8px;
+
+  background: var(--color-white);
+
+  transition: border-color 0.2s ease;
+
+  &:focus-within {
+    border-color: var(--color-accent);
+  }
+
+  img {
+    display: block;
+
+    flex: 0 0 auto;
+
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+  }
+
+  input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+
+    border: 0;
+    outline: 0;
+
+    background: transparent;
+    color: var(--color-primary);
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+
+    &::placeholder {
+      color: var(--text-secondary);
+
+      opacity: 1;
+    }
+
+    &::-webkit-search-cancel-button {
+      cursor: pointer;
+    }
+  }
+}
+
+/* =========================================
+   FILTER FOOTER
+   ========================================= */
+
+.startListFilter__footer {
+  position: absolute;
+
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  padding: 8px;
+
+  background: var(--color-white);
+
+  box-shadow: 0 -4px 16px rgba(0, 32, 55, 0.08);
+}
+
+.startListFilter__submit {
+  width: 100%;
+
+  justify-content: center;
 }
