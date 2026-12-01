@@ -107,3 +107,13 @@
     margin-top: 48px;
   }
 }
+
+.galleryDetail__menu {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  .button-secondary {
+    max-height: 2.625rem;
+  }
+}

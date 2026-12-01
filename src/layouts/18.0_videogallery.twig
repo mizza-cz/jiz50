@@ -1,0 +1,101 @@
+{% extends "@components/base/base.twig" %} {% set title = "12.0_gallery" %} {%
+block main %}
+
+<section
+  class="subpageHero d-lg-flex d-none"
+  style="background-image: url('images/content/archive.png')"
+>
+  <div class="container">
+    <div class="subpageHero__content">
+      <h1 class="h1 mb-4">Galerie</h1>
+    </div>
+  </div>
+</section>
+
+<section class="gallerySection">
+  <div class="menuLinks mb-lg-8 mb-4">
+    <div class="container">
+      <ul class="menuLinks__list">
+        <li>
+          <a href="gallery.html"> Fotogalerie </a>
+        </li>
+
+        <li>
+          <a href="gallery-video.html" class="active"> Videogalerie </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container">
+    <p class="fw-medium mb-4">
+      Ve videogalerii najdeš výběr videí z jednotlivých závodů a událostí.
+    </p>
+
+    <form
+      class="d-flex flex-wrap align-items-center position-relative gap-md-3 gap-2 mb-3"
+    >
+      <div class="formSelect">
+        <select class="js-select" name="years[]" data-placeholder="Ročník">
+          <option value="2">2027</option>
+          <option value="3" selected>2026</option>
+          <option value="4">2025</option>
+          <option value="5">2024</option>
+        </select>
+      </div>
+    </form>
+
+    {% set videos = [ { title: "ČEZ Jizerská 50 2026", image:
+    "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg", url:
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }, { title: "Atmosféra
+    Jizerské 50", image:
+    "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg", url:
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }, { title: "Start ČEZ
+    Jizerské 50", image:
+    "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg", url:
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }, { title: "Jizerská 50 -
+    sestřih", image: "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+    url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }, { title: "Bedřichovská
+    30", image: "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg", url:
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }, { title: "Jizerská 25",
+    image: "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg", url:
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ" } ] %}
+
+    <div class="row g-lg-6 g-4">
+      {% for item in videos %}
+      <div class="col-lg-4 col-md-6">
+        <a
+          href="{{ item.url }}"
+          class="galleryCard galleryCard--video"
+          data-fslightbox="videos"
+        >
+          <div class="galleryCard__image">
+            <img src="{{ item.image }}" alt="{{ item.title }}" loading="lazy" />
+
+            <span class="galleryCard__play" aria-hidden="true">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M8 5L19 12L8 19V5Z" fill="currentColor" />
+              </svg>
+            </span>
+          </div>
+
+          <h3 class="galleryCard__title">
+            {{ item.title }}
+          </h3>
+        </a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="divider-2 my-lg-20 my-10"></div>
+
+  {% include "@components/hp-competitions/hp-competitions.twig" %}
+</section>
+{% endblock %}

@@ -41,3 +41,55 @@
   font-size: 24px;
   line-height: 115.99999999999999%;
 }
+.galleryCard--video {
+  .galleryCard__image {
+    position: relative;
+
+    &::after {
+      content: "";
+
+      position: absolute;
+      inset: 0;
+
+      background: rgba(0, 0, 0, 0.12);
+
+      pointer-events: none;
+    }
+  }
+
+  &:hover {
+    .galleryCard__play {
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+  }
+}
+
+.galleryCard__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 56px;
+  height: 56px;
+
+  border-radius: 50%;
+
+  background: var(--color-white);
+  color: var(--color-primary);
+
+  transform: translate(-50%, -50%);
+
+  transition: transform 0.2s ease;
+
+  pointer-events: none;
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
