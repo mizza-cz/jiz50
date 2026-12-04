@@ -49,11 +49,8 @@
     max-width: none;
     width: calc(50% - 12px);
   }
-  @include media-breakpoint-only(sm) {
-    max-width: none;
-    width: calc(50% - 12px);
-  }
-  @include media-breakpoint-down(sm) {
+
+  @include media-breakpoint-down(md) {
     max-width: none;
     width: 100%;
   }
