@@ -113,7 +113,7 @@
 
 .programPage__program {
   display: grid;
-  grid-template-columns: 350px minmax(0, 1fr);
+  grid-template-columns: 24rem minmax(0, 1fr);
   gap: 24px;
 
   @include media-breakpoint-down(lg) {
@@ -383,13 +383,16 @@
 /* PRACTICAL INFO */
 
 .programPage__info {
-  max-width: 920px;
   margin: 0 auto;
+  padding-bottom: 40px;
+  @include media-breakpoint-down(lg) {
+    padding-bottom: 0;
+  }
 }
 
 .programInfoGroup {
   display: grid;
-  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-columns: 25rem minmax(0, 1fr);
   gap: 40px;
 
   margin-bottom: 32px;
