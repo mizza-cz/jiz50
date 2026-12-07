@@ -70,22 +70,6 @@ categoryPlace: "1", time: "02:05:50", gallery: true } ] %}
                     />
                   </a>
 
-                  {% if item.gallery %}
-                  <a
-                    href="#"
-                    class="resultsPage__action resultsTooltip"
-                    data-tooltip="Galerie"
-                    aria-label="Galerie"
-                  >
-                    <img
-                      src="images/ico/camera.svg"
-                      width="22"
-                      height="22"
-                      alt=""
-                    />
-                  </a>
-                  {% endif %}
-
                   <a
                     href="../files/diplom.pdf"
                     download
@@ -166,5 +150,6 @@ categoryPlace: "1", time: "02:05:50", gallery: true } ] %}
       </article>
       {% endfor %}
     </div>
+    <a href="#" class="button-secondary d-flex mx-auto mt-6">zpět</a>
   </div>
 </section>

@@ -2,18 +2,7 @@
   background-color: var(--color-primary);
   color: var(--color-white);
   position: relative;
-  &::before {
-    content: "";
-    position: absolute;
-    background-color: var(--color-primary);
-    height: 24px;
-    width: 60%;
-    border-bottom-right-radius: 48px;
-    top: -16px;
-    @include media-breakpoint-down(lg) {
-      display: none;
-    }
-  }
+
   @include media-breakpoint-down(lg) {
     border-radius: 0 0 24px 0;
   }
@@ -53,7 +42,7 @@
   @include media-breakpoint-down(md) {
     max-width: none;
     width: 100%;
-  }   
+  }
 }
 
 .competitionPriceCard__head {

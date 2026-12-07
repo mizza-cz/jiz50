@@ -8,6 +8,9 @@
 
 .resultDetail__table {
   min-width: 800px;
+  thead {
+    background: rgba(0, 32, 55, 0.5) !important;
+  }
 }
 
 /* MOBILE */
