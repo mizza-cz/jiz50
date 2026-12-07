@@ -525,12 +525,15 @@
     </div>
     <div class="resultsPage__pagination">
       <div class="text-secondary fw-medium text-center">
-        Výsledky 1–20 z 240
+        Výsledky 1–100 z 240
       </div>
-
-      <button class="button-secondary" type="button">
-        Načíst další výsledky
-      </button>
+      <div class="formSelect">
+        <select class="js-select" name="limit" data-placeholder="100">
+          <option value="20">20</option>
+          <option value="50">50</option>
+          <option value="100" selected>100</option>
+        </select>
+      </div>
     </div>
   </div>
 </section>

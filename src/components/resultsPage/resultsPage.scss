@@ -1,3 +1,13 @@
+.subpageHero.subpageHero--results {
+  &::before {
+    background: rgba(173, 15, 8, 0.8);
+  }
+}
+.subpageHero--results__img {
+  width: 320px;
+  height: auto;
+  object-fit: contain;
+}
 .resultsPage {
   padding: 48px 0 72px;
 

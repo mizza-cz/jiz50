@@ -307,13 +307,16 @@
 			<section class="subpageHero subpageHero--results" style="background-image: url('images/content/results.png')">
 				<div class="container">
 					<div class="subpageHero__content">
-						<h1 class="h1 mb-4">Výsledky</h1>
-						<div class="subtitle-primary">JIZERSKÁ 50 2026</div>
+						<div class="d-flex justify-content-between gap-4 align-items-end flex-wrap">
+							<h1 class="h1 mb-4">Výsledky</h1>
+							<img class="subpageHero--results__img" src="images/ico/gi.svg" alt="" />
+						</div>
+						<!-- <div class="subtitle-primary">JIZERSKÁ 50 2026</div> -->
 					</div>
 				</div>
 				<div class="subpageHero__segment">
 					<div class="container w-100">
-						<div class="d-lg-flex d-none align-items-center gap-2   text-white mb-2 py-3 px-4">
+						<div class="d-lg-flex d-none align-items-center gap-2 text-white mb-2 py-3 px-4">
 							<img src="images/ico/dr-max.svg" width="45" height="16" class="object-fit-contain" alt="" />
 							Výsledky měřeného úseku Dr. Max
 						</div>
@@ -3234,12 +3237,15 @@
 					</div>
 					<div class="resultsPage__pagination">
 						<div class="text-secondary fw-medium text-center">
-							Výsledky 1–20 z 240
+							Výsledky 1–100 z 240
 						</div>
-
-						<button class="button-secondary" type="button">
-							Načíst další výsledky
-						</button>
+						<div class="formSelect">
+							<select class="js-select" name="limit" data-placeholder="100">
+								<option value="20">20</option>
+								<option value="50">50</option>
+								<option value="100" selected>100</option>
+							</select>
+						</div>
 					</div>
 				</div>
 			</section>
