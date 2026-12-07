@@ -39,7 +39,7 @@
 .resultsPage__filters {
   display: flex;
   align-items: flex-start;
-  flex-wrap: wrap;
+  // flex-wrap: wrap;
   gap: 12px;
   justify-content: space-between;
   margin-bottom: 12px;
@@ -63,8 +63,8 @@
   .button-primary,
   .button-secondary {
     min-width: 126px;
-    min-height: 42px;
-
+    // min-height: 42px;
+    height: 2.625rem;
     justify-content: center;
   }
 }
@@ -157,6 +157,8 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  flex: 0 0 246px;
+  width: 246px;
   .button-primary,
   .button-secondary {
     min-width: 126px;
