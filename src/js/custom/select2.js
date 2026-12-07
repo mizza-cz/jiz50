@@ -34,7 +34,14 @@ if (
         return optionEl;
       },
     });
-
+    /* MOBILE: po výběru zavřít multiselect */
+    if (isMultiple) {
+      select.on("select2:select", function () {
+        if (window.innerWidth < 992) {
+          select.select2("close");
+        }
+      });
+    }
     const select2Container = select.next(".select2-container");
     const selection = select2Container.find(".select2-selection");
 
