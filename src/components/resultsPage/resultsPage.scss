@@ -183,7 +183,7 @@
     min-width: max-content;
   }
   thead {
-    background: rgba(0, 32, 55, 0.5);
+    background: var(--color-red);
     color: var(--color-white);
   }
   th {
@@ -267,14 +267,19 @@
   height: 24px;
 
   text-decoration: none;
-
+  color: var(--color-icon-primary);
   img {
     display: block;
-
     width: 22px;
     height: 22px;
-
     object-fit: contain;
+  }
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+  &:hover {
+    color: var(--color-red);
   }
 }
 
