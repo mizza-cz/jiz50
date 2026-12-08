@@ -195,3 +195,56 @@
   letter-spacing: 0.15px;
   white-space: nowrap;
 }
+
+/// links
+.weatherSmartTrack {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  min-height: 88px;
+  padding: 20px 24px;
+
+  background: var(--color-light-gray);
+  border-radius: 8px;
+
+  color: var(--color-primary);
+  text-decoration: none;
+
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background: var(--border-dark-hover);
+  }
+
+  @include media-breakpoint-down(lg) {
+    background: var(--color-white);
+  }
+
+  @include media-breakpoint-down(sm) {
+    min-height: 76px;
+    padding: 16px;
+  }
+}
+
+.weatherSmartTrack__content {
+  min-width: 0;
+}
+
+.weatherSmartTrack__icon {
+  display: flex;
+  flex: 0 0 40px;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  color: var(--color-primary);
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
