@@ -4,6 +4,11 @@
   @include media-breakpoint-down(lg) {
     padding-top: 24px;
   }
+  .formSelect {
+    @include media-breakpoint-down(md) {
+      width: 100%;
+    }
+  }
 }
 
 /* =========================
