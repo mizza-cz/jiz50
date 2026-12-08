@@ -1,0 +1,466 @@
+.smartTrack {
+  padding: 64px 0 0;
+
+  @include media-breakpoint-down(lg) {
+    padding-top: 80px;
+  }
+}
+
+.smartTrack__eyebrow {
+  margin-bottom: 12px;
+
+  color: var(--color-pink);
+
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.smartTrack__title {
+  max-width: 620px;
+  margin-bottom: 24px;
+}
+
+.smartTrack__intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  align-items: start;
+  gap: 64px;
+
+  padding-bottom: 64px;
+
+  @include media-breakpoint-down(lg) {
+    grid-template-columns: 1fr;
+    gap: 32px;
+
+    padding-bottom: 40px;
+  }
+}
+
+.smartTrack__introContent {
+  max-width: 760px;
+}
+
+.smartTrack__text {
+  color: var(--text-secondary);
+
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.65;
+
+  p {
+    margin: 0;
+
+    & + p {
+      margin-top: 20px;
+    }
+  }
+
+  strong {
+    color: var(--color-primary);
+    font-weight: 800;
+  }
+}
+
+/* =========================
+   INFO CARD
+   ========================= */
+
+.smartTrackInfo {
+  padding: 24px;
+
+  background: var(--color-light-gray);
+  border-radius: 0 0 24px 0;
+
+  color: var(--color-primary);
+
+  @include media-breakpoint-down(md) {
+    padding: 20px 16px;
+  }
+}
+
+.smartTrackInfo__line {
+  width: 32px;
+  height: 4px;
+  margin-bottom: 20px;
+
+  background: var(--color-pink);
+}
+
+.smartTrackInfo__label {
+  margin-bottom: 24px;
+
+  color: var(--text-secondary);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.smartTrackInfo__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 16px;
+}
+
+.smartTrackInfo__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  strong {
+    color: var(--color-pink);
+
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  span {
+    color: var(--text-secondary);
+
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  &--full {
+    grid-column: 1 / -1;
+  }
+}
+
+.smartTrackInfo__divider {
+  height: 1px;
+  margin: 24px 0;
+
+  background: var(--border-dark-hover);
+}
+
+.smartTrackInfo {
+  p {
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    strong {
+      color: var(--color-primary);
+    }
+  }
+}
+
+.smartTrackInfo__partner {
+  margin-top: 16px;
+
+  color: var(--color-pink);
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* =========================
+   DIVIDER
+   ========================= */
+
+.smartTrack__divider {
+  width: 100%;
+  height: 1px;
+
+  background: var(--border-dark-hover);
+}
+
+/* =========================
+   TIPS
+   ========================= */
+
+.smartTrackTips {
+  padding: 56px 0 64px;
+
+  @include media-breakpoint-down(lg) {
+    padding: 40px 0;
+  }
+}
+
+.smartTrackTips__title {
+  max-width: 620px;
+  margin-bottom: 36px;
+}
+
+.smartTrackTips__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 72px;
+
+  padding: 0;
+  margin: 0;
+
+  list-style: none;
+
+  @include media-breakpoint-down(md) {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.smartTrackTips__item {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+
+  p {
+    margin: 0;
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  strong {
+    color: var(--color-primary);
+    font-weight: 800;
+  }
+}
+
+.smartTrackTips__number {
+  color: var(--color-pink);
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* =========================
+   DATA
+   ========================= */
+
+.smartTrackData {
+  padding: 56px 0 64px;
+
+  background: var(--color-bg-50);
+
+  @include media-breakpoint-down(lg) {
+    padding: 40px 0;
+  }
+}
+
+.smartTrackData__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+
+  margin-bottom: 40px;
+
+  .button-primary {
+    flex: 0 0 auto;
+  }
+
+  @include media-breakpoint-down(md) {
+    align-items: stretch;
+    flex-direction: column;
+
+    margin-bottom: 32px;
+
+    .button-primary {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+}
+
+.smartTrackData__subtitle {
+  position: relative;
+
+  margin-bottom: 8px;
+  padding-left: 16px;
+
+  color: var(--color-primary);
+
+  font-size: 18px;
+  font-weight: 800;
+
+  &::before {
+    content: "";
+
+    position: absolute;
+    top: 2px;
+    bottom: 2px;
+    left: 0;
+
+    width: 3px;
+
+    background: var(--color-pink);
+  }
+}
+
+/* =========================
+   TABLE
+   ========================= */
+
+.smartTrackMeasurements {
+  margin-bottom: 40px;
+}
+
+.smartTrackMeasurements__description {
+  margin-bottom: 16px;
+
+  color: var(--text-secondary);
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.smartTrackTableWrap {
+  overflow-x: auto;
+
+  background: var(--color-white);
+  border-radius: 8px;
+
+  box-shadow: 0 4px 20px rgba(0, 32, 55, 0.06);
+}
+
+.smartTrackTable {
+  width: 100%;
+  min-width: 900px;
+
+  border-collapse: collapse;
+
+  thead {
+    background: var(--color-pink);
+    color: var(--color-white);
+  }
+
+  th {
+    padding: 14px 16px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  td {
+    padding: 12px 16px;
+
+    color: var(--color-primary);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    white-space: nowrap;
+  }
+
+  tbody {
+    tr {
+      &:nth-child(odd) {
+        background: rgba(232, 0, 109, 0.06);
+      }
+    }
+  }
+
+  strong {
+    color: var(--color-pink);
+    font-weight: 800;
+  }
+}
+
+.smartTrackData__note {
+  margin-top: 10px;
+
+  color: var(--text-secondary);
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* =========================
+   DASHBOARD
+   ========================= */
+
+.smartTrackDashboard {
+  margin-top: 48px;
+}
+
+.smartTrackDashboard__frame {
+  position: relative;
+
+  width: 100%;
+  min-height: 600px;
+
+  overflow: hidden;
+
+  background: var(--color-white);
+  border-radius: 8px;
+
+  box-shadow: 0 4px 20px rgba(0, 32, 55, 0.08);
+
+  iframe {
+    display: block;
+
+    width: 100%;
+    height: 700px;
+
+    border: 0;
+  }
+
+  @include media-breakpoint-down(md) {
+    min-height: 500px;
+
+    iframe {
+      height: 600px;
+    }
+  }
+}
+
+/* =========================
+   CTA
+   ========================= */
+
+.smartTrackCta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+
+  margin-top: 40px;
+  padding: 20px 24px;
+
+  background: var(--color-white);
+  border-radius: 8px;
+
+  .button-primary {
+    flex: 0 0 auto;
+  }
+
+  @include media-breakpoint-down(md) {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+
+    padding: 20px 16px;
+
+    .button-primary {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+}
+
+.smartTrackCta__title {
+  margin-bottom: 4px;
+
+  color: var(--color-primary);
+
+  font-size: 18px;
+  font-weight: 800;
+}

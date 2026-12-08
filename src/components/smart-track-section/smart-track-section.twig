@@ -1,0 +1,251 @@
+<section class="smartTrack">
+  <div class="container-lg">
+    <div class="smartTrack__intro">
+      <div class="smartTrack__introContent">
+        <div class="smartTrack__eyebrow">CHYTRÁ STOPA × T-MOBILE</div>
+
+        <h2 class="h2 smartTrack__title">
+          Dobrá stopa začíná správnými informacemi.
+        </h2>
+
+        <div class="smartTrack__text">
+          <p>
+            Na trase pracuje síť
+            <strong>čtyř IoT čidel a dvou meteostanic</strong>, které v reálném
+            čase sledují všechno, co rozhoduje o dobrém skluzu:
+            <strong>teplotu a vlhkost vzduchu</strong>. Čidla měří přímo ve
+            sněhu, někdy až <strong>30 cm pod povrchem</strong>, takže přesně
+            ukážou rozdíl mezi ranním mrazem na hřebenech a měkčím sněhem v
+            údolí.
+          </p>
+
+          <p>
+            Údaje z technologií
+            <strong>T-Mobile se pravidelně aktualizují</strong>, stanice ČHMÚ
+            pak zpravidla průběžně doplňují data. Výsledkem je nejaktuálnější
+            přehled podmínek na trase. Ať jedeš závod, nebo si chceš jen
+            protáhnout nohy,
+            <strong>
+              dopředu víš, kde panují jaké podmínky, a hlavně jakou zvolit mázu.
+            </strong>
+          </p>
+        </div>
+      </div>
+
+      <aside class="smartTrackInfo">
+        <div class="smartTrackInfo__line"></div>
+
+        <div class="smartTrackInfo__label">TECHNOLOGIE NA TRASE</div>
+
+        <div class="smartTrackInfo__stats">
+          <div class="smartTrackInfo__stat">
+            <strong>4</strong>
+            <span>IoT čidla</span>
+          </div>
+
+          <div class="smartTrackInfo__stat">
+            <strong>2</strong>
+            <span>meteostanice</span>
+          </div>
+
+          <div class="smartTrackInfo__stat smartTrackInfo__stat--full">
+            <strong>30 cm</strong>
+            <span>měření až pod povrchem sněhu</span>
+          </div>
+        </div>
+
+        <div class="smartTrackInfo__divider"></div>
+
+        <p>
+          Chytrá stopa vzniká díky prémiovému partnerství s
+          <strong>T-Mobile</strong>, který zajišťuje čidla, přenos dat i jejich
+          dostupnost online, a spolupráci s ČHMÚ.
+        </p>
+
+        <div class="smartTrackInfo__partner">PRÉMIOVÝ PARTNER - T-MOBILE</div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="smartTrack__divider"></div>
+
+  <div class="container-lg">
+    <div class="smartTrackTips">
+      <div class="smartTrack__eyebrow">PRO ZÁVODNÍKY I BĚŽKAŘE</div>
+
+      <h2 class="h2 smartTrackTips__title">
+        Kdy se vyplatí sledovat Chytrou stopu?
+      </h2>
+
+      <ol class="smartTrackTips__list">
+        <li class="smartTrackTips__item">
+          <span class="smartTrackTips__number"> 01 </span>
+
+          <p>
+            Zkontroluj podmínky <strong>ještě doma</strong>, abys věděl, co tě
+            čeká a jak se na to připravit.
+          </p>
+        </li>
+
+        <li class="smartTrackTips__item">
+          <span class="smartTrackTips__number"> 02 </span>
+
+          <p>
+            Podle teploty a vlhkosti sněhu vyber
+            <strong>správný vosk.</strong>
+          </p>
+        </li>
+
+        <li class="smartTrackTips__item">
+          <span class="smartTrackTips__number"> 03 </span>
+
+          <p>
+            Vyber si trasu podle toho, kde panují
+            <strong>nejlepší podmínky.</strong>
+          </p>
+        </li>
+
+        <li class="smartTrackTips__item">
+          <span class="smartTrackTips__number"> 04 </span>
+
+          <p>Před svým závodem sleduj, jak se mění podmínky během dne.</p>
+        </li>
+
+        <li class="smartTrackTips__item">
+          <span class="smartTrackTips__number"> 05 </span>
+
+          <p>
+            Vyčkej na ideální den a vyraz, až budou Jizerky
+            <strong>v top formě.</strong>
+          </p>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="smartTrackData">
+    <div class="container-lg">
+      <div class="smartTrackData__header">
+        <div>
+          <div class="smartTrack__eyebrow">DATA PŘÍMO Z TRASY</div>
+
+          <h2 class="h2 mb-1">Chytrá stopa v praxi</h2>
+
+          <div class="text-secondary fw-medium">
+            Teplota, vlhkost, poloha čidel přehledně na jednom místě
+          </div>
+        </div>
+
+        <a
+          href="https://iot.t-mobile.cz"
+          class="button-primary bg-pink"
+          target="_blank"
+          rel="noopener"
+        >
+          Otevřít živý dashboard {% include "@images/external-link.svg" %}
+        </a>
+      </div>
+
+      <div class="smartTrackMeasurements">
+        <h3 class="smartTrackData__subtitle">Aktuální měření na trase</h3>
+
+        <div class="smartTrackMeasurements__description">
+          Stanice tabulky zobrazují aktuální naměřené hodnoty na jednotlivých
+          místech trasy.
+        </div>
+
+        {% set measurements = [ { place: "U Buku", km: "1,6 km", temperature:
+        "10.8 °C", snowTemperature: "10.7 °C", humidity: "80.5 %", snow: "*" },
+        { place: "Nová louka", km: "2,8 km", temperature: "13.7 °C",
+        snowTemperature: "*", humidity: "*", snow: "*" }, { place: "Rozmezí",
+        km: "8,6 km", temperature: "13.1 °C", snowTemperature: "*", humidity:
+        "*", snow: "0 cm" }, { place: "Cesta pod Černým vrchem", km: "18,0 km",
+        temperature: "11.0 °C", snowTemperature: "9.2 °C", humidity: "88.1 %",
+        snow: "*" }, { place: "Jizerka", km: "22,5 km", temperature: "14.4 °C",
+        snowTemperature: "*", humidity: "53.0 %", snow: "0 cm" }, { place:
+        "Promenádní cesta", km: "24,0 km", temperature: "10.6 °C",
+        snowTemperature: "11.2 °C", humidity: "61.1 %", snow: "*" }, { place:
+        "Smědava", km: "28,8 km", temperature: "14.8 °C", snowTemperature: "*",
+        humidity: "50.0 %", snow: "*" }, { place: "Tetřeví bouda", km: "35,6
+        km", temperature: "11.2 °C", snowTemperature: "10.5 °C", humidity: "79.1
+        %", snow: "*" }, { place: "Krásná Máří", km: "37,5 km", temperature:
+        "14.3 °C", snowTemperature: "*", humidity: "*", snow: "*" }, { place:
+        "Pod přehradou", km: "46,0 km", temperature: "10.3 °C", snowTemperature:
+        "9.8 °C", humidity: "86.8 %", snow: "*" }, { place: "Bílé buky", km:
+        "N/A", temperature: "11.2 °C", snowTemperature: "11.1 °C", humidity:
+        "80.3 %", snow: "*" }, { place: "Přehrada Černá Nisa", km: "N/A",
+        temperature: "16.8 °C", snowTemperature: "*", humidity: "46.0 %", snow:
+        "0 cm" } ] %}
+
+        <div class="smartTrackTableWrap">
+          <table class="smartTrackTable">
+            <thead>
+              <tr>
+                <th>Místo měření</th>
+                <th>Kilometr na trase</th>
+                <th>Teplota</th>
+                <th>Teplota sněhu</th>
+                <th>Vlhkost</th>
+                <th>Výška sněhu</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              {% for item in measurements %}
+              <tr>
+                <td>
+                  <strong>{{ item.place }}</strong>
+                </td>
+
+                <td>{{ item.km }}</td>
+                <td>{{ item.temperature }}</td>
+                <td>{{ item.snowTemperature }}</td>
+                <td>{{ item.humidity }}</td>
+                <td>{{ item.snow }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="smartTrackData__note">
+          * Tento údaj není na uvedeném místě měřen.
+        </div>
+      </div>
+
+      <div class="smartTrackDashboard">
+        <h3 class="smartTrackData__subtitle">Živý dashboard</h3>
+
+        <div class="smartTrackDashboard__frame">
+          <iframe
+            src="https://iot.t-mobile.cz"
+            title="T-Mobile Chytrá stopa dashboard"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="smartTrackCta">
+        <div>
+          <div class="smartTrackCta__title">
+            Sleduj podmínky před každou jízdou.
+          </div>
+
+          <div class="text-secondary fw-medium">
+            Vývoj naměřených teplot a další informace najdeš na dashboardu od
+            T-Mobile IoT.
+          </div>
+        </div>
+
+        <a
+          href="https://iot.t-mobile.cz"
+          class="button-primary bg-pink"
+          target="_blank"
+          rel="noopener"
+        >
+          Přejít na dashboard {% include "@images/external-link.svg" %}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

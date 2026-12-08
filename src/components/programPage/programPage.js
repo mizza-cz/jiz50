@@ -8,6 +8,23 @@ document.querySelectorAll(".programPage").forEach((page) => {
   const program = page.querySelector(".programPage__program");
   const detailWrapper = page.querySelector(".js-program-detail");
   const detailClose = page.querySelector(".js-program-detail-close");
+  const backdrop = page.querySelector(".js-program-backdrop");
+
+  const closeDetail = () => {
+    if (program) {
+      program.classList.remove("is-detail-open");
+    }
+
+    if (detailWrapper) {
+      detailWrapper.classList.remove("is-open");
+    }
+
+    if (backdrop) {
+      backdrop.classList.remove("is-open");
+    }
+
+    document.body.classList.remove("is-program-detail-open");
+  };
 
   tabs.forEach((tab) => {
     tab.addEventListener("click", function () {
@@ -20,6 +37,8 @@ document.querySelectorAll(".programPage").forEach((page) => {
       panels.forEach((panel) => {
         panel.classList.toggle("is-active", panel.dataset.panel === target);
       });
+
+      closeDetail();
     });
   });
 
@@ -39,16 +58,32 @@ document.querySelectorAll(".programPage").forEach((page) => {
       });
 
       if (window.innerWidth < 992) {
-        program.classList.add("is-detail-open");
-        detailWrapper.classList.add("is-open");
+        if (program) {
+          program.classList.add("is-detail-open");
+        }
+
+        if (detailWrapper) {
+          detailWrapper.classList.add("is-open");
+        }
+
+        if (backdrop) {
+          backdrop.classList.add("is-open");
+        }
+
+        document.body.classList.add("is-program-detail-open");
       }
     });
   });
 
   if (detailClose) {
     detailClose.addEventListener("click", function () {
-      program.classList.remove("is-detail-open");
-      detailWrapper.classList.remove("is-open");
+      closeDetail();
+    });
+  }
+
+  if (backdrop) {
+    backdrop.addEventListener("click", function () {
+      closeDetail();
     });
   }
 
@@ -59,6 +94,8 @@ document.querySelectorAll(".programPage").forEach((page) => {
       });
 
       this.classList.add("is-active");
+
+      closeDetail();
     });
   });
 });

@@ -1,0 +1,20 @@
+{% extends "@components/base/base.twig" %} {% set title = "19.0_smart-track" %}
+{% block main %}
+
+<section
+  class="subpageHero smartTrackHero d-lg-flex d-none"
+  style="background-image: url('images/content/archive.png')"
+>
+  <div class="container-lg">
+    <div class="subpageHero__content">
+      <h1 class="h1 mb-4">Chytrá stopa</h1>
+
+      <div class="subtitle-primary">
+        Aktuální podmínky na trase díky T-Mobile
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include "@components/smart-track-section/smart-track-section.twig" %} {%
+endblock %}
