@@ -137,7 +137,7 @@
         </div>
 
         <a
-          href="https://iot.t-mobile.cz"
+          href="https://iot.t-mobile.cz/dashboard/27e35310-bedb-11f0-bd01-eb9766e979b8?publicId=bc06ec60-0fcf-11ec-8c31-db13cc9a8546&state=W3siaWQiOiJzZW56b3IgMSIsInBhcmFtcyI6e319XQ%253D%253D"
           class="button-primary bg-pink"
           target="_blank"
           rel="noopener"
@@ -193,15 +193,29 @@
             <tbody>
               {% for item in measurements %}
               <tr>
-                <td>
+                <td data-label="Místo měření">
                   <strong>{{ item.place }}</strong>
                 </td>
 
-                <td>{{ item.km }}</td>
-                <td>{{ item.temperature }}</td>
-                <td>{{ item.snowTemperature }}</td>
-                <td>{{ item.humidity }}</td>
-                <td>{{ item.snow }}</td>
+                <td data-label="Kilometr na trase">
+                  {{ item.km }}
+                </td>
+
+                <td data-label="Teplota">
+                  {{ item.temperature }}
+                </td>
+
+                <td data-label="Teplota sněhu">
+                  {{ item.snowTemperature }}
+                </td>
+
+                <td data-label="Vlhkost">
+                  {{ item.humidity }}
+                </td>
+
+                <td data-label="Výška sněhu">
+                  {{ item.snow }}
+                </td>
               </tr>
               {% endfor %}
             </tbody>
@@ -218,7 +232,7 @@
 
         <div class="smartTrackDashboard__frame">
           <iframe
-            src="https://iot.t-mobile.cz"
+            src="https://iot.t-mobile.cz/dashboard/27e35310-bedb-11f0-bd01-eb9766e979b8?publicId=bc06ec60-0fcf-11ec-8c31-db13cc9a8546&state=W3siaWQiOiJzZW56b3IgMSIsInBhcmFtcyI6e319XQ%253D%253D"
             title="T-Mobile Chytrá stopa dashboard"
             loading="lazy"
           ></iframe>
@@ -238,7 +252,7 @@
         </div>
 
         <a
-          href="https://iot.t-mobile.cz"
+          href="https://iot.t-mobile.cz/dashboard/27e35310-bedb-11f0-bd01-eb9766e979b8?publicId=bc06ec60-0fcf-11ec-8c31-db13cc9a8546&state=W3siaWQiOiJzZW56b3IgMSIsInBhcmFtcyI6e319XQ%253D%253D"
           class="button-primary bg-pink"
           target="_blank"
           rel="noopener"

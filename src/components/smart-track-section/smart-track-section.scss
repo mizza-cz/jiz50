@@ -373,7 +373,84 @@
     font-weight: 800;
   }
 }
+@include media-breakpoint-down(md) {
+  .smartTrackTableWrap {
+    overflow: visible;
 
+    background: transparent;
+    border-radius: 0;
+
+    box-shadow: none;
+  }
+
+  .smartTrackTable {
+    min-width: 0;
+
+    thead {
+      display: none;
+    }
+
+    tbody {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    tr {
+      display: block;
+
+      overflow: hidden;
+
+      border: 1px solid var(--color-pink);
+
+      background: var(--color-white) !important;
+    }
+
+    td {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+
+      width: 100%;
+      min-height: 34px;
+      padding: 6px 12px;
+
+      color: var(--color-primary);
+
+      font-size: 13px;
+      line-height: 1.2;
+
+      white-space: normal;
+
+      &:not(:first-child)::before {
+        content: attr(data-label);
+
+        font-weight: 700;
+      }
+
+      &:nth-child(even) {
+        background: rgba(232, 0, 109, 0.06);
+      }
+    }
+
+    td:first-child {
+      min-height: 36px;
+      padding: 8px 12px;
+
+      background: var(--color-pink);
+      color: var(--color-white);
+
+      strong {
+        color: var(--color-white);
+      }
+
+      &::before {
+        display: none;
+      }
+    }
+  }
+}
 .smartTrackData__note {
   margin-top: 10px;
 
