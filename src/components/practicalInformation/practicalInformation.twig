@@ -73,24 +73,24 @@
           <h3 class="practicalInformation__infoTitle">Doprava</h3>
 
           <div class="practicalInformation__infoContent">
-            {% include "@components/infoAccordion/infoAccordion.twig" with {
+            {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-1",
             title: "Autobusová doprava k výdeji čísel", text: "DÍKY PODPOŘE
             NAŠICH PARTNERŮ JSME PRO KAŽDÉHO ÚČASTNÍKA PŘIPRAVILI ATRAKTIVNÍ
             BENEFITY:", items: [ "Startovní číslo s nalepeným měřícím čipem",
             "Křišťálová medaile Jizerská 50 (v cíli závodu)", "Pamětní kovová
             medaile od České mincovny", "Dárky a slevy od partnerů" ] } %} {%
-            include "@components/infoAccordion/infoAccordion.twig" with { title:
+            include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-2", title:
             "Autobusová doprava z Liberce", text: "Autobusová doprava z Liberce
             bude zajištěna v pravidelných intervalech před startem závodu.",
             items: [ "Odjezdy z centra Liberce", "Příjezd přímo do Bedřichova",
             "Doporučujeme využít veřejnou dopravu", "Přesný jízdní řád bude
             zveřejněn před závodem" ] } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title:
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-3", title:
             "Autobusová doprava z Prahy", text: "Pro závodníky bude připravena
             možnost autobusové dopravy z Prahy.", items: [ "Odjezd v ranních
             hodinách", "Příjezd do Bedřichova před zahájením programu",
             "Rezervace místa bude nutná předem" ] } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title:
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-4", title:
             "Autobusová doprava do Brna", text: "Po skončení závodu bude možné
             využít organizovanou autobusovou dopravu.", items: [ "Odjezd po
             skončení hlavního programu", "Přesný čas bude upřesněn", "Kapacita
@@ -102,12 +102,12 @@
           <h3 class="practicalInformation__infoTitle">Parkování</h3>
 
           <div class="practicalInformation__infoContent">
-            {% include "@components/infoAccordion/infoAccordion.twig" with {
+            {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-5",
             title: "Parkování v Bedřichově", text: "Parkování v místě závodu
             bude během akce omezené.", items: [ "Řiďte se pokyny pořadatelů",
             "Využívejte pouze vyznačená parkoviště", "Příjezd doporučujeme s
             dostatečným předstihem" ] } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title:
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-6", title:
             "Parkování v Liberci", text: "Doporučujeme využít záchytná
             parkoviště v Liberci a dále pokračovat hromadnou dopravou.", items:
             [ "Parkovací kapacity jsou větší než v Bedřichově", "Na závod
@@ -122,13 +122,13 @@
           </h3>
 
           <div class="practicalInformation__infoContent">
-            {% include "@components/infoAccordion/infoAccordion.twig" with {
+            {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-7",
             title: "Ubytování v Bedřichově", text: "V Bedřichově a jeho okolí je
             možné využít hotely, penziony i soukromé ubytování.", items: [
             "Doporučujeme rezervovat ubytování s předstihem", "Kapacity v
             termínu závodu bývají rychle obsazené", "Ověřte si možnosti dopravy
             na start" ] } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title:
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-8", title:
             "Ubytování v Liberci", text: "Liberec nabízí širší výběr hotelů a
             dalších možností ubytování.", items: [ "Dobré spojení do
             Bedřichova", "Širší nabídka hotelů a apartmánů", "Možnost využít
@@ -142,11 +142,11 @@
           </h3>
 
           <div class="practicalInformation__infoContent">
-            {% include "@components/infoAccordion/infoAccordion.twig" with {
+            {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-9",
             title: "Jablonec nad Nisou", text: "Další možnosti ubytování nabízí
             také Jablonec nad Nisou.", items: [ "Hotely", "Penziony",
             "Apartmány", "Dobrá dostupnost do Bedřichova" ] } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title: "Okolí
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-10", title: "Okolí
             Jizerských hor", text: "Ubytování lze využít také v dalších obcích v
             okolí Jizerských hor.", items: [ "Janov nad Nisou", "Josefův Důl",
             "Hejnice", "Desná" ] } %}
@@ -159,12 +159,12 @@
           </h3>
 
           <div class="practicalInformation__infoContent">
-            {% include "@components/infoAccordion/infoAccordion.twig" with {
+            {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-11",
             title: "Turistické informační centrum Liberec", text: "Informační
             centrum vám pomůže s dopravou, ubytováním a dalšími službami v
             regionu.", items: [ "Informace o ubytování", "Turistické informace",
             "Doprava v regionu" ] } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title:
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-12", title:
             "Turistické informační centrum Jablonec nad Nisou", text: "Další
             informace o službách a možnostech ubytování získáte také v
             informačním centru v Jablonci nad Nisou.", items: [ "Ubytování",
@@ -208,7 +208,7 @@
       </p>
 
       <div class="practicalInformation__accordionList">
-        {% include "@components/infoAccordion/infoAccordion.twig" with { title:
+        {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-13", title:
         "Důležité upozornění k přeregistracím", text: "Přeregistraci je možné
         provést pouze za splnění podmínek stanovených pořadatelem.", items: [
         "Přeregistrace je možná pouze do stanoveného termínu.", "Po uzavření
@@ -216,13 +216,13 @@
         závodníka je nutné uvést správné osobní údaje nového účastníka.",
         "Původní startovní číslo nelze převést bez provedení oficiální
         přeregistrace." ] } %} {% include
-        "@components/infoAccordion/infoAccordion.twig" with { title: "Návod na
+        "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-14", title: "Návod na
         změnu v registraci online", text: "Změnu údajů nebo převod registrace
         můžete provést ve svém účtu v registračním systému.", items: [
         "Přihlaste se do svého účtu.", "Otevřete detail své registrace.",
         "Zvolte možnost změny nebo přeregistrace.", "Vyplňte nové údaje a změnu
         potvrďte.", "Po úspěšném dokončení obdržíte potvrzení e-mailem." ] } %}
-        {% include "@components/infoAccordion/infoAccordion.twig" with { title:
+        {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-15", title:
         "Návod na změnu v registraci na místě", text: "Po ukončení online
         registrací je možné provést přeregistraci pouze osobně v závodní
         kanceláři.", items: [ "Dostavte se do závodní kanceláře během výdeje
@@ -252,33 +252,33 @@
       <h2 class="h2 text-center mb-6">Často se ptáte</h2>
 
       <div class="practicalInformation__accordionList">
-        {% include "@components/infoAccordion/infoAccordion.twig" with { title:
+        {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-16", title:
         "Jak změnit platební metodu", text: "Platební metodu můžete změnit ve
         svém účtu v registračním systému.", items: [ "Přihlaste se do svého
         účtu.", "Otevřete detail registrace.", "Zvolte možnost změny platební
         metody.", "Vyberte novou platební metodu a změnu potvrďte." ] } %} {%
-        include "@components/infoAccordion/infoAccordion.twig" with { title:
+        include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-17", title:
         "Jak upravit údaje v registraci", text: "Některé osobní údaje je možné
         upravit přímo v detailu registrace.", items: [ "Přihlaste se do svého
         účtu.", "Otevřete svou registraci.", "Upravte dostupné údaje.", "Změny
         uložte." ] } %} {% include
-        "@components/infoAccordion/infoAccordion.twig" with { title: "Co dělat
+        "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-18", title: "Co dělat
         při chybné platbě", text: "Pokud při platbě došlo k chybě, nejprve
         zkontrolujte stav své registrace.", items: [ "Ověřte, zda nebyla platba
         přesto přijata.", "Zkontrolujte potvrzovací e-mail.", "Při
         přetrvávajícím problému kontaktujte podporu.", "Neprovádějte opakovanou
         platbu bez ověření stavu." ] } %} {% include
-        "@components/infoAccordion/infoAccordion.twig" with { title: "Kde najdu
+        "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-19", title: "Kde najdu
         potvrzení o registraci", text: "Potvrzení registrace je dostupné po
         přihlášení do registračního systému.", items: [ "Přihlaste se do svého
         účtu.", "Otevřete detail registrace.", "Zkontrolujte stav registrace a
         platby.", "Potvrzení bývá zároveň zasláno na registrační e-mail." ] } %}
-        {% include "@components/infoAccordion/infoAccordion.twig" with { title:
+        {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-20", title:
         "Ověření identity při registraci", text: "V některých případech může být
         potřeba ověřit identitu závodníka.", items: [ "Používejte správné osobní
         údaje.", "Jméno a datum narození musí odpovídat závodníkovi.", "Při
         výdeji startovního čísla může být vyžadován doklad totožnosti." ] } %}
-        {% include "@components/infoAccordion/infoAccordion.twig" with { title:
+        {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "practical-21", title:
         "Jak získat vrácení peněz", text: "Možnost vrácení startovného se řídí
         podmínkami registrace a storna.", items: [ "Zkontrolujte storno podmínky
         závodu.", "Kontaktujte pořadatele včas před termínem závodu.", "Uveďte

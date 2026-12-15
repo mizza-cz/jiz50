@@ -19,13 +19,11 @@
 	<!--****** Styles  ******-->
 
 	<!--****** Scripts  ******-->
-	<link rel="preload" href="https://code.jquery.com/jquery-3.6.0.min.js" as="script" crossorigin />
-	<link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" as="script" crossorigin />
 	<link rel="preload" href="js/scripts.js" as="script" />
 	<!-- ****** scripts ****** -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
 
-	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.css" />
+	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.css" />
 
 	<link rel="stylesheet" href="js/leaflet-fullscreen/Control.FullScreen.css" />
 </head>
@@ -603,59 +601,51 @@
 
 								<div class="programInfoGroup__content">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-1">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak získat vrácení peněz
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Informace k výdeji
-															startovních čísel a organizaci.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Připravte si doklad
-																totožnosti.</li>
-															<li>Výdej probíhá v závodní kanceláři.</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-1" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Informace k výdeji
+													startovních čísel a organizaci.</div>
+												<ul class="infoAccordion__list">
+													<li>Připravte si doklad
+														totožnosti.</li>
+													<li>Výdej probíhá v závodní kanceláři.</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-2">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Možnosti platby - kreditní karta a PayPal
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Podrobné
-															informace k platbě a registraci.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Možnosti platby - kreditní karta a PayPal</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-2" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Podrobné
+													informace k platbě a registraci.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -665,59 +655,51 @@
 
 								<div class="programInfoGroup__content">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-3">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak získat vrácení peněz
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Autobusová doprava k
-															výdeji čísel.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Naplánujte si cestu včas.</li>
-															<li>Doporučujeme
-																využít organizovanou dopravu.</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-3" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Autobusová doprava k
+													výdeji čísel.</div>
+												<ul class="infoAccordion__list">
+													<li>Naplánujte si cestu včas.</li>
+													<li>Doporučujeme
+														využít organizovanou dopravu.</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-4">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Možnosti platby - kreditní karta a PayPal
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Informace o
-															dopravě z Liberce.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Možnosti platby - kreditní karta a PayPal</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-4" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Informace o
+													dopravě z Liberce.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -727,53 +709,45 @@
 
 								<div class="programInfoGroup__content">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-5">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak získat vrácení peněz
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Informace k parkování.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-5" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Informace k parkování.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-6">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Možnosti platby - kreditní karta a PayPal
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Další
-															možnosti parkování.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Možnosti platby - kreditní karta a PayPal</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-6" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Další
+													možnosti parkování.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -783,54 +757,46 @@
 
 								<div class="programInfoGroup__content">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-7">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak získat vrácení peněz
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Možnosti ubytování v okolí
-															závodu.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-7" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Možnosti ubytování v okolí
+													závodu.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-8">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Možnosti platby - kreditní karta a PayPal
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Další informace
-															k ubytování.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Možnosti platby - kreditní karta a PayPal</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-8" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Další informace
+													k ubytování.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -840,54 +806,46 @@
 
 								<div class="programInfoGroup__content">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-9">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak získat vrácení peněz
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Kontakty na informační
-															centra.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-9" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Kontakty na informační
+													centra.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="program-10">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Možnosti platby - kreditní karta a PayPal
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Další kontaktní
-															informace.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Možnosti platby - kreditní karta a PayPal</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="program-10" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Další kontaktní
+													informace.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -1245,13 +1203,12 @@
 			</div>
 		</footer>
 	</div>
-	<script defer src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-	<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-gpx/2.1.2/gpx.js"></script>
 
-	<!-- <script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/locales/cs.js"></script> -->
-	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.js"></script>
+	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.js"></script>
 
 	<script src="js/leaflet-fullscreen/Control.FullScreen.js"></script>
 	<script defer src="js/scripts.js"></script>

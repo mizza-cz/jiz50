@@ -3,33 +3,28 @@
     class="infoAccordion__toggle js-info-accordion"
     type="button"
     aria-expanded="false"
+    aria-controls="{{ panelId }}"
   >
     <span class="infoAccordion__body">
-      <span class="infoAccordion__title">
-        {{ title }}
-      </span>
-
-      {% if text or items %}
-      <span class="infoAccordion__content">
-        <span class="infoAccordion__contentInner">
-          {% if text %}
-          <span class="infoAccordion__text">
-            {{ text }}
-          </span>
-          {% endif %} {% if items %}
-          <ul class="infoAccordion__list">
-            {% for item in items %}
-            <li>{{ item }}</li>
-            {% endfor %}
-          </ul>
-          {% endif %}
-        </span>
-      </span>
-      {% endif %}
+      <span class="infoAccordion__title">{{ title }}</span>
     </span>
-
-    <span class="infoAccordion__icon">
+    <span class="infoAccordion__icon" aria-hidden="true">
       {% include "@images/arrow-down.svg" %}
     </span>
   </button>
+
+  <div class="infoAccordion__content" id="{{ panelId }}" inert>
+    <div class="infoAccordion__contentInner">
+      {% if text %}
+      <div class="infoAccordion__text">{{ text }}</div>
+      {% endif %}
+      {% if items %}
+      <ul class="infoAccordion__list">
+        {% for item in items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </div>
 </div>

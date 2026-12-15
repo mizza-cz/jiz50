@@ -1,15 +1,25 @@
-const infoAccordionButtons = document.querySelectorAll(".js-info-accordion");
+function setInfoAccordionState(button, expanded) {
+  button.setAttribute("aria-expanded", String(expanded));
+  const panel = button.nextElementSibling;
+  if (panel && panel.classList.contains("infoAccordion__content")) {
+    panel.toggleAttribute("inert", !expanded);
+  }
+}
 
-infoAccordionButtons.forEach((button) => {
-  button.addEventListener("click", function () {
-    const isOpen = this.getAttribute("aria-expanded") === "true";
-
-    infoAccordionButtons.forEach((otherButton) => {
-      if (otherButton === this) return;
-
-      otherButton.setAttribute("aria-expanded", "false");
+function toggleInfoAccordion() {
+  const expand = this.getAttribute("aria-expanded") !== "true";
+  if (expand) {
+    document.querySelectorAll('.js-info-accordion[aria-expanded="true"]').forEach((other) => {
+      const accordion = other.closest(".infoAccordion");
+      if (!accordion || !accordion.contains(this)) {
+        setInfoAccordionState(other, false);
+      }
     });
+  }
+  setInfoAccordionState(this, expand);
+}
 
-    this.setAttribute("aria-expanded", String(!isOpen));
-  });
-});
+function initInfoAccordion(button) {
+  setInfoAccordionState(button, button.getAttribute("aria-expanded") === "true");
+  button.addEventListener("click", toggleInfoAccordion);
+}

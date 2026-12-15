@@ -19,13 +19,11 @@
 	<!--****** Styles  ******-->
 
 	<!--****** Scripts  ******-->
-	<link rel="preload" href="https://code.jquery.com/jquery-3.6.0.min.js" as="script" crossorigin />
-	<link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" as="script" crossorigin />
 	<link rel="preload" href="js/scripts.js" as="script" />
 	<!-- ****** scripts ****** -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
 
-	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.css" />
+	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.css" />
 
 	<link rel="stylesheet" href="js/leaflet-fullscreen/Control.FullScreen.css" />
 </head>
@@ -445,82 +443,70 @@
 							<div class="col-lg-6">
 								<div class="d-flex flex-column gap-2">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="wax-1">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													ČEZ Jizerská 50
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Kompletní příprava lyží zahrnuje
-															čištění skluznice, volbu vhodného vosku podle aktuálních podmínek a
-															finální vykartáčování před závodem.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">ČEZ Jizerská 50</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="wax-1" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Kompletní příprava lyží zahrnuje
+													čištění skluznice, volbu vhodného vosku podle aktuálních podmínek a
+													finální vykartáčování před závodem.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="wax-2">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jizerská 25 & Bedřichovská 30
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Ošetření
-															skluzných zón optimální variantou skluzného vosku včetně struktury.
-															Aplikace ideálního stoupacího vosku nebo ošetření stoupacích pásů.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jizerská 25 & Bedřichovská 30</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="wax-2" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Ošetření
+													skluzných zón optimální variantou skluzného vosku včetně struktury.
+													Aplikace ideálního stoupacího vosku nebo ošetření stoupacích pásů.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="wax-3">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jizerská 10 & Jizerská 17
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Servis je přizpůsoben
-															kratším tratím a aktuální předpovědi. Součástí je příprava
-															skluznice, kontrola stoupací zóny a doporučení vhodného mazání.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jizerská 10 & Jizerská 17</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="wax-3" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Servis je přizpůsoben
+													kratším tratím a aktuální předpovědi. Součástí je příprava
+													skluznice, kontrola stoupací zóny a doporučení vhodného mazání.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -534,82 +520,70 @@
 							<div class="col-lg-6">
 								<div class="d-flex flex-column gap-2">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="wax-4">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													ČEZ Jizerská 50
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Lyže je možné předat v servisním
-															místě SWIX v Bedřichově nejpozději večer před závodem. Přesný čas
-															předání obdržíte po dokončení objednávky.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">ČEZ Jizerská 50</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="wax-4" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Lyže je možné předat v servisním
+													místě SWIX v Bedřichově nejpozději večer před závodem. Přesný čas
+													předání obdržíte po dokončení objednávky.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="wax-5">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jizerská 25 & Bedřichovská 30
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Lyže přijímáme
-															den před závodem ve vyznačeném servisním stanu v areálu Bedřichov.
-															Hotové lyže budou připraveny k vyzvednutí před startem.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jizerská 25 & Bedřichovská 30</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="wax-5" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Lyže přijímáme
+													den před závodem ve vyznačeném servisním stanu v areálu Bedřichov.
+													Hotové lyže budou připraveny k vyzvednutí před startem.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="wax-6">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jizerská 10 & Jizerská 17
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Předání probíhá na označeném
-															výdejním místě podle pokynů v potvrzení objednávky. Doporučujeme
-															dorazit s dostatečným předstihem.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jizerská 10 & Jizerská 17</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="wax-6" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Předání probíhá na označeném
+													výdejním místě podle pokynů v potvrzení objednávky. Doporučujeme
+													dorazit s dostatečným předstihem.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -1334,13 +1308,12 @@
 			</div>
 		</footer>
 	</div>
-	<script defer src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-	<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-gpx/2.1.2/gpx.js"></script>
 
-	<!-- <script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/locales/cs.js"></script> -->
-	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.js"></script>
+	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.js"></script>
 
 	<script src="js/leaflet-fullscreen/Control.FullScreen.js"></script>
 	<script defer src="js/scripts.js"></script>

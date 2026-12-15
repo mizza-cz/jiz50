@@ -19,13 +19,11 @@
 	<!--****** Styles  ******-->
 
 	<!--****** Scripts  ******-->
-	<link rel="preload" href="https://code.jquery.com/jquery-3.6.0.min.js" as="script" crossorigin />
-	<link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" as="script" crossorigin />
 	<link rel="preload" href="js/scripts.js" as="script" />
 	<!-- ****** scripts ****** -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
 
-	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.css" />
+	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.css" />
 
 	<link rel="stylesheet" href="js/leaflet-fullscreen/Control.FullScreen.css" />
 </head>
@@ -463,57 +461,49 @@
 						<div class="row g-6">
 							<div class="col-lg-6">
 								<div class="infoAccordion">
-									<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+									<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-info-1">
 										<span class="infoAccordion__body">
-											<span class="infoAccordion__title">
-												Limity pro zařazení do startovních vln
-											</span>
-
-											<span class="infoAccordion__content">
-												<span class="infoAccordion__contentInner">
-													<span class="infoAccordion__text">
-														Informace o
-														limitech a pravidlech pro zařazení závodníků do jednotlivých
-														startovních vln.
-													</span>
-												</span>
-											</span>
+											<span class="infoAccordion__title">Limity pro zařazení do startovních vln</span>
 										</span>
-
-										<span class="infoAccordion__icon">
+										<span class="infoAccordion__icon" aria-hidden="true">
 											<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-												<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-												<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-												<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-											</svg> </span>
+												<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+												<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+												<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+											</svg>
+										</span>
 									</button>
+
+									<div class="infoAccordion__content" id="race-info-1" inert>
+										<div class="infoAccordion__contentInner">
+											<div class="infoAccordion__text">Informace o
+												limitech a pravidlech pro zařazení závodníků do jednotlivých
+												startovních vln.</div>
+										</div>
+									</div>
 								</div>
 							</div>
 							<div class="col-lg-6">
 								<div class="infoAccordion">
-									<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+									<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-info-2">
 										<span class="infoAccordion__body">
-											<span class="infoAccordion__title">
-												Časový limit závodu
-											</span>
-
-											<span class="infoAccordion__content">
-												<span class="infoAccordion__contentInner">
-													<span class="infoAccordion__text">
-														Závod je nutné dokončit do
-														stanoveného časového limitu.
-													</span>
-												</span>
-											</span>
+											<span class="infoAccordion__title">Časový limit závodu</span>
 										</span>
-
-										<span class="infoAccordion__icon">
+										<span class="infoAccordion__icon" aria-hidden="true">
 											<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-												<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-												<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-												<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-											</svg> </span>
+												<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+												<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+												<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+											</svg>
+										</span>
 									</button>
+
+									<div class="infoAccordion__content" id="race-info-2" inert>
+										<div class="infoAccordion__contentInner">
+											<div class="infoAccordion__text">Závod je nutné dokončit do
+												stanoveného časového limitu.</div>
+										</div>
+									</div>
 								</div>
 							</div>
 						</div>
@@ -720,139 +710,122 @@
 
 								<div class="competitionFaq__accordions">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-1">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Ověření identity
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Při registraci používejte stejné
-															osobní údaje, které budou uvedeny na startovní listině.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Ověření identity</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-1" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">
+													<p>Při registraci používejte stejné osobní údaje, které budou uvedeny na <a href="04.0_start-list.html">startovní listině</a>.</p>
+												</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-2">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Další info
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<ul class="infoAccordion__list">
-															<li>Start 8:00 - 9:26 ve vlnách</li>
-															<li>Limit na Knajpě 11:30</li>
-															<li>Limit na Jizerce 13:30</li>
-															<li>Limit na Smědavě
-																14:15 (se sběrným busem)</li>
-															<li>Limit na Hřebínku 16:00</li>
-															<li>Limit v cíli
-																17:30</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Další info</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-2" inert>
+											<div class="infoAccordion__contentInner">
+												<ul class="infoAccordion__list">
+													<li>Start 8:00 - 9:26 ve vlnách</li>
+													<li>Limit na Knajpě 11:30</li>
+													<li>Limit na Jizerce 13:30</li>
+													<li>Limit na Smědavě
+														14:15 (se sběrným busem)</li>
+													<li>Limit na Hřebínku 16:00</li>
+													<li>Limit v cíli
+														17:30</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-3">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Časový
-													limit závodu
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Závodník musí projet jednotlivými kontrolními
-															body v předepsaných časových limitech. Po jejich překročení může být
-															ze závodu stažen.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Časový
+													limit závodu</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-3" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Závodník musí projet jednotlivými kontrolními
+													body v předepsaných časových limitech. Po jejich překročení může být
+													ze závodu stažen.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-4">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Ověření identity při registraci
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Při převzetí startovního
-															čísla může být vyžadován doklad totožnosti nebo potvrzení
-															registrace.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Ověření identity při registraci</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-4" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Při převzetí startovního
+													čísla může být vyžadován doklad totožnosti nebo potvrzení
+													registrace.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-5">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Možnosti platby - kreditní karta a PayPal
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Startovné lze
-															uhradit online platební kartou nebo dalšími platebními metodami
-															dostupnými v registračním systému.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Možnosti platby - kreditní karta a PayPal</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-5" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Startovné lze
+													uhradit online platební kartou nebo dalšími platebními metodami
+													dostupnými v registračním systému.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -862,54 +835,46 @@
 
 								<div class="competitionFaq__accordions">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-6">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak získat vrácení peněz
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Možnost vrácení
-															startovného se řídí aktuálními storno podmínkami závodu.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-6" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Možnost vrácení
+													startovného se řídí aktuálními storno podmínkami závodu.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-7">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Možnosti platby - kreditní karta a PayPal
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Po dokončení
-															registrace budete přesměrováni na bezpečnou platební bránu.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Možnosti platby - kreditní karta a PayPal</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-7" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Po dokončení
+													registrace budete přesměrováni na bezpečnou platební bránu.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -923,158 +888,134 @@
 
 								<div class="competitionFaq__accordions">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-8">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak změnit platební metodu
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Pokud platba nebyla
-															dokončena, můžete v detailu registrace zvolit jinou dostupnou
-															platební metodu.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak změnit platební metodu</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-8" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Pokud platba nebyla
+													dokončena, můžete v detailu registrace zvolit jinou dostupnou
+													platební metodu.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-9">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak
-													změnit platební metodu
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Po úspěšném zaplacení se stav
-															registrace automaticky aktualizuje.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak
+													změnit platební metodu</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-9" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Po úspěšném zaplacení se stav
+													registrace automaticky aktualizuje.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-10">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak
-													změnit platební metodu
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															V případě problémů s platbou
-															kontaktujte podporu registračního systému.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak
+													změnit platební metodu</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-10" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">V případě problémů s platbou
+													kontaktujte podporu registračního systému.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-11">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak
-													změnit platební metodu
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Dostupné možnosti platby se mohou
-															lišit podle typu registrace.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak
+													změnit platební metodu</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-11" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Dostupné možnosti platby se mohou
+													lišit podle typu registrace.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-12">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Ověření identity při registraci
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Zkontrolujte správnost
-															jména, data narození a kontaktních údajů před odesláním registrace.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Ověření identity při registraci</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-12" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Zkontrolujte správnost
+													jména, data narození a kontaktních údajů před odesláním registrace.</div>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="race-faq-13">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jak získat vrácení peněz
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Žádost o refundaci je
-															nutné podat podle aktuálních pravidel pořadatele.
-														</span>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="race-faq-13" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Žádost o refundaci je
+													nutné podat podle aktuálních pravidel pořadatele.</div>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -1702,13 +1643,12 @@
 			</div>
 		</footer>
 	</div>
-	<script defer src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-	<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-gpx/2.1.2/gpx.js"></script>
 
-	<!-- <script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/locales/cs.js"></script> -->
-	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.js"></script>
+	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.js"></script>
 
 	<script src="js/leaflet-fullscreen/Control.FullScreen.js"></script>
 	<script defer src="js/scripts.js"></script>

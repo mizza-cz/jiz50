@@ -25,28 +25,17 @@ if (resultsFilterClose && resultsMobileFilter) {
   });
 }
 
-const resultsRows = document.querySelectorAll(".js-results-row");
+function toggleResultsRow() {
+  const row = this.closest(".resultsPageMobileRow");
+  if (!row) return;
 
-resultsRows.forEach((button) => {
-  button.addEventListener("click", function () {
-    const row = this.closest(".resultsPageMobileRow");
-    const isOpen = row.classList.contains("is-open");
-
-    document
-      .querySelectorAll(".resultsPageMobileRow.is-open")
-      .forEach((openRow) => {
-        openRow.classList.remove("is-open");
-
-        const openButton = openRow.querySelector(".js-results-row");
-
-        if (openButton) {
-          openButton.setAttribute("aria-expanded", "false");
-        }
-      });
-
-    if (!isOpen) {
-      row.classList.add("is-open");
-      this.setAttribute("aria-expanded", "true");
-    }
+  const expand = !row.classList.contains("is-open");
+  document.querySelectorAll(".resultsPageMobileRow.is-open").forEach((openRow) => {
+    openRow.classList.remove("is-open");
+    const button = openRow.querySelector(".js-results-row");
+    if (button) button.setAttribute("aria-expanded", "false");
   });
-});
+
+  row.classList.toggle("is-open", expand);
+  this.setAttribute("aria-expanded", String(expand));
+}

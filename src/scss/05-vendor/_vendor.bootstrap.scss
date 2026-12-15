@@ -31,7 +31,12 @@
 //@import "../../node_modules/bootstrap/scss/close";
 //@import "../../node_modules/bootstrap/scss/toasts";
 @import "../../node_modules/bootstrap/scss/modal";
-//@import "../../node_modules/bootstrap/scss/tooltip";
+/*! purgecss start ignore */
+$tooltip-color: var(--color-white);
+$tooltip-bg: var(--color-primary);
+$tooltip-border-radius: 4px;
+@import "../../node_modules/bootstrap/scss/tooltip";
+/*! purgecss end ignore */
 //@import "../../node_modules/bootstrap/scss/popover";
 //@import "../../node_modules/bootstrap/scss/carousel";
 //@import "../../node_modules/bootstrap/scss/spinners";

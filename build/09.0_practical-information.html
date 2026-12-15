@@ -19,13 +19,11 @@
 	<!--****** Styles  ******-->
 
 	<!--****** Scripts  ******-->
-	<link rel="preload" href="https://code.jquery.com/jquery-3.6.0.min.js" as="script" crossorigin />
-	<link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" as="script" crossorigin />
 	<link rel="preload" href="js/scripts.js" as="script" />
 	<!-- ****** scripts ****** -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" />
 
-	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.css" />
+	<link rel="stylesheet" href="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.css" />
 
 	<link rel="stylesheet" href="js/leaflet-fullscreen/Control.FullScreen.css" />
 </head>
@@ -439,132 +437,116 @@
 
 								<div class="practicalInformation__infoContent">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-1">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Autobusová doprava k výdeji čísel
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															DÍKY PODPOŘE
-															NAŠICH PARTNERŮ JSME PRO KAŽDÉHO ÚČASTNÍKA PŘIPRAVILI ATRAKTIVNÍ
-															BENEFITY:
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Startovní číslo s nalepeným měřícím čipem</li>
-															<li>Křišťálová medaile Jizerská 50 (v cíli závodu)</li>
-															<li>Pamětní kovová
-																medaile od České mincovny</li>
-															<li>Dárky a slevy od partnerů</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Autobusová doprava k výdeji čísel</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-1" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">DÍKY PODPOŘE
+													NAŠICH PARTNERŮ JSME PRO KAŽDÉHO ÚČASTNÍKA PŘIPRAVILI ATRAKTIVNÍ
+													BENEFITY:</div>
+												<ul class="infoAccordion__list">
+													<li>Startovní číslo s nalepeným měřícím čipem</li>
+													<li>Křišťálová medaile Jizerská 50 (v cíli závodu)</li>
+													<li>Pamětní kovová
+														medaile od České mincovny</li>
+													<li>Dárky a slevy od partnerů</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-2">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Autobusová doprava z Liberce
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Autobusová doprava z Liberce
-															bude zajištěna v pravidelných intervalech před startem závodu.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Odjezdy z centra Liberce</li>
-															<li>Příjezd přímo do Bedřichova</li>
-															<li>Doporučujeme využít veřejnou dopravu</li>
-															<li>Přesný jízdní řád bude
-																zveřejněn před závodem</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Autobusová doprava z Liberce</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-2" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Autobusová doprava z Liberce
+													bude zajištěna v pravidelných intervalech před startem závodu.</div>
+												<ul class="infoAccordion__list">
+													<li>Odjezdy z centra Liberce</li>
+													<li>Příjezd přímo do Bedřichova</li>
+													<li>Doporučujeme využít veřejnou dopravu</li>
+													<li>Přesný jízdní řád bude
+														zveřejněn před závodem</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-3">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Autobusová doprava z Prahy
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Pro závodníky bude připravena
-															možnost autobusové dopravy z Prahy.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Odjezd v ranních
-																hodinách</li>
-															<li>Příjezd do Bedřichova před zahájením programu</li>
-															<li>Rezervace místa bude nutná předem</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Autobusová doprava z Prahy</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-3" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Pro závodníky bude připravena
+													možnost autobusové dopravy z Prahy.</div>
+												<ul class="infoAccordion__list">
+													<li>Odjezd v ranních
+														hodinách</li>
+													<li>Příjezd do Bedřichova před zahájením programu</li>
+													<li>Rezervace místa bude nutná předem</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-4">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Autobusová doprava do Brna
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Po skončení závodu bude možné
-															využít organizovanou autobusovou dopravu.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Odjezd po
-																skončení hlavního programu</li>
-															<li>Přesný čas bude upřesněn</li>
-															<li>Kapacita
-																autobusu je omezená</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Autobusová doprava do Brna</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-4" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Po skončení závodu bude možné
+													využít organizovanou autobusovou dopravu.</div>
+												<ul class="infoAccordion__list">
+													<li>Odjezd po
+														skončení hlavního programu</li>
+													<li>Přesný čas bude upřesněn</li>
+													<li>Kapacita
+														autobusu je omezená</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -574,67 +556,59 @@
 
 								<div class="practicalInformation__infoContent">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-5">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Parkování v Bedřichově
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Parkování v místě závodu
-															bude během akce omezené.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Řiďte se pokyny pořadatelů</li>
-															<li>Využívejte pouze vyznačená parkoviště</li>
-															<li>Příjezd doporučujeme s
-																dostatečným předstihem</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Parkování v Bedřichově</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-5" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Parkování v místě závodu
+													bude během akce omezené.</div>
+												<ul class="infoAccordion__list">
+													<li>Řiďte se pokyny pořadatelů</li>
+													<li>Využívejte pouze vyznačená parkoviště</li>
+													<li>Příjezd doporučujeme s
+														dostatečným předstihem</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-6">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Parkování v Liberci
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Doporučujeme využít záchytná
-															parkoviště v Liberci a dále pokračovat hromadnou dopravou.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Parkovací kapacity jsou větší než v Bedřichově</li>
-															<li>Na závod
-																navazují autobusové spoje</li>
-															<li>Aktuální informace budou zveřejněny
-																před akcí</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Parkování v Liberci</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-6" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Doporučujeme využít záchytná
+													parkoviště v Liberci a dále pokračovat hromadnou dopravou.</div>
+												<ul class="infoAccordion__list">
+													<li>Parkovací kapacity jsou větší než v Bedřichově</li>
+													<li>Na závod
+														navazují autobusové spoje</li>
+													<li>Aktuální informace budou zveřejněny
+														před akcí</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -646,68 +620,60 @@
 
 								<div class="practicalInformation__infoContent">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-7">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Ubytování v Bedřichově
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															V Bedřichově a jeho okolí je
-															možné využít hotely, penziony i soukromé ubytování.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Doporučujeme rezervovat ubytování s předstihem</li>
-															<li>Kapacity v
-																termínu závodu bývají rychle obsazené</li>
-															<li>Ověřte si možnosti dopravy
-																na start</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Ubytování v Bedřichově</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-7" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">V Bedřichově a jeho okolí je
+													možné využít hotely, penziony i soukromé ubytování.</div>
+												<ul class="infoAccordion__list">
+													<li>Doporučujeme rezervovat ubytování s předstihem</li>
+													<li>Kapacity v
+														termínu závodu bývají rychle obsazené</li>
+													<li>Ověřte si možnosti dopravy
+														na start</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-8">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Ubytování v Liberci
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Liberec nabízí širší výběr hotelů a
-															dalších možností ubytování.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Dobré spojení do
-																Bedřichova</li>
-															<li>Širší nabídka hotelů a apartmánů</li>
-															<li>Možnost využít
-																závodní autobusovou dopravu</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Ubytování v Liberci</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-8" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Liberec nabízí širší výběr hotelů a
+													dalších možností ubytování.</div>
+												<ul class="infoAccordion__list">
+													<li>Dobré spojení do
+														Bedřichova</li>
+													<li>Širší nabídka hotelů a apartmánů</li>
+													<li>Možnost využít
+														závodní autobusovou dopravu</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -719,67 +685,59 @@
 
 								<div class="practicalInformation__infoContent">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-9">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Jablonec nad Nisou
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Další možnosti ubytování nabízí
-															také Jablonec nad Nisou.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Hotely</li>
-															<li>Penziony</li>
-															<li>Apartmány</li>
-															<li>Dobrá dostupnost do Bedřichova</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Jablonec nad Nisou</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-9" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Další možnosti ubytování nabízí
+													také Jablonec nad Nisou.</div>
+												<ul class="infoAccordion__list">
+													<li>Hotely</li>
+													<li>Penziony</li>
+													<li>Apartmány</li>
+													<li>Dobrá dostupnost do Bedřichova</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-10">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Okolí
-													Jizerských hor
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Ubytování lze využít také v dalších obcích v
-															okolí Jizerských hor.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Janov nad Nisou</li>
-															<li>Josefův Důl</li>
-															<li>Hejnice</li>
-															<li>Desná</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Okolí
+													Jizerských hor</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-10" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Ubytování lze využít také v dalších obcích v
+													okolí Jizerských hor.</div>
+												<ul class="infoAccordion__list">
+													<li>Janov nad Nisou</li>
+													<li>Josefův Důl</li>
+													<li>Hejnice</li>
+													<li>Desná</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -791,67 +749,59 @@
 
 								<div class="practicalInformation__infoContent">
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-11">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Turistické informační centrum Liberec
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Informační
-															centrum vám pomůže s dopravou, ubytováním a dalšími službami v
-															regionu.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Informace o ubytování</li>
-															<li>Turistické informace</li>
-															<li>Doprava v regionu</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Turistické informační centrum Liberec</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-11" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Informační
+													centrum vám pomůže s dopravou, ubytováním a dalšími službami v
+													regionu.</div>
+												<ul class="infoAccordion__list">
+													<li>Informace o ubytování</li>
+													<li>Turistické informace</li>
+													<li>Doprava v regionu</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 									<div class="infoAccordion">
-										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+										<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-12">
 											<span class="infoAccordion__body">
-												<span class="infoAccordion__title">
-													Turistické informační centrum Jablonec nad Nisou
-												</span>
-
-												<span class="infoAccordion__content">
-													<span class="infoAccordion__contentInner">
-														<span class="infoAccordion__text">
-															Další
-															informace o službách a možnostech ubytování získáte také v
-															informačním centru v Jablonci nad Nisou.
-														</span>
-														<ul class="infoAccordion__list">
-															<li>Ubytování</li>
-															<li>Doprava</li>
-															<li>Tipy v okolí</li>
-															<li>Aktuální turistické informace</li>
-														</ul>
-													</span>
-												</span>
+												<span class="infoAccordion__title">Turistické informační centrum Jablonec nad Nisou</span>
 											</span>
-
-											<span class="infoAccordion__icon">
+											<span class="infoAccordion__icon" aria-hidden="true">
 												<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-													<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-													<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-													<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-												</svg> </span>
+													<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+													<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+													<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+												</svg>
+											</span>
 										</button>
+
+										<div class="infoAccordion__content" id="practical-12" inert>
+											<div class="infoAccordion__contentInner">
+												<div class="infoAccordion__text">Další
+													informace o službách a možnostech ubytování získáte také v
+													informačním centru v Jablonci nad Nisou.</div>
+												<ul class="infoAccordion__list">
+													<li>Ubytování</li>
+													<li>Doprava</li>
+													<li>Tipy v okolí</li>
+													<li>Aktuální turistické informace</li>
+												</ul>
+											</div>
+										</div>
 									</div>
 								</div>
 							</div>
@@ -942,106 +892,94 @@
 
 						<div class="practicalInformation__accordionList">
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-13">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Důležité upozornění k přeregistracím
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Přeregistraci je možné
-													provést pouze za splnění podmínek stanovených pořadatelem.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Přeregistrace je možná pouze do stanoveného termínu.</li>
-													<li>Po uzavření
-														online registrací lze změnu provést pouze na místě.</li>
-													<li>Při změně
-														závodníka je nutné uvést správné osobní údaje nového účastníka.</li>
-													<li>Původní startovní číslo nelze převést bez provedení oficiální
-														přeregistrace.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Důležité upozornění k přeregistracím</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-13" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Přeregistraci je možné
+											provést pouze za splnění podmínek stanovených pořadatelem.</div>
+										<ul class="infoAccordion__list">
+											<li>Přeregistrace je možná pouze do stanoveného termínu.</li>
+											<li>Po uzavření
+												online registrací lze změnu provést pouze na místě.</li>
+											<li>Při změně
+												závodníka je nutné uvést správné osobní údaje nového účastníka.</li>
+											<li>Původní startovní číslo nelze převést bez provedení oficiální
+												přeregistrace.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-14">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Návod na
-											změnu v registraci online
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Změnu údajů nebo převod registrace
-													můžete provést ve svém účtu v registračním systému.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Přihlaste se do svého účtu.</li>
-													<li>Otevřete detail své registrace.</li>
-													<li>Zvolte možnost změny nebo přeregistrace.</li>
-													<li>Vyplňte nové údaje a změnu
-														potvrďte.</li>
-													<li>Po úspěšném dokončení obdržíte potvrzení e-mailem.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Návod na
+											změnu v registraci online</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-14" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Změnu údajů nebo převod registrace
+											můžete provést ve svém účtu v registračním systému.</div>
+										<ul class="infoAccordion__list">
+											<li>Přihlaste se do svého účtu.</li>
+											<li>Otevřete detail své registrace.</li>
+											<li>Zvolte možnost změny nebo přeregistrace.</li>
+											<li>Vyplňte nové údaje a změnu
+												potvrďte.</li>
+											<li>Po úspěšném dokončení obdržíte potvrzení e-mailem.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-15">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Návod na změnu v registraci na místě
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Po ukončení online
-													registrací je možné provést přeregistraci pouze osobně v závodní
-													kanceláři.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Dostavte se do závodní kanceláře během výdeje
-														startovních čísel.</li>
-													<li>Připravte si údaje původního i nového závodníka.</li>
-													<li>Pořadatel provede změnu registrace v systému.</li>
-													<li>Po dokončení změny
-														obdrží nový závodník odpovídající startovní číslo.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Návod na změnu v registraci na místě</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-15" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Po ukončení online
+											registrací je možné provést přeregistraci pouze osobně v závodní
+											kanceláři.</div>
+										<ul class="infoAccordion__list">
+											<li>Dostavte se do závodní kanceláře během výdeje
+												startovních čísel.</li>
+											<li>Připravte si údaje původního i nového závodníka.</li>
+											<li>Pořadatel provede změnu registrace v systému.</li>
+											<li>Po dokončení změny
+												obdrží nový závodník odpovídající startovní číslo.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 						</div>
 
@@ -1061,205 +999,181 @@
 
 						<div class="practicalInformation__accordionList">
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-16">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Jak změnit platební metodu
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Platební metodu můžete změnit ve
-													svém účtu v registračním systému.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Přihlaste se do svého
-														účtu.</li>
-													<li>Otevřete detail registrace.</li>
-													<li>Zvolte možnost změny platební
-														metody.</li>
-													<li>Vyberte novou platební metodu a změnu potvrďte.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Jak změnit platební metodu</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-16" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Platební metodu můžete změnit ve
+											svém účtu v registračním systému.</div>
+										<ul class="infoAccordion__list">
+											<li>Přihlaste se do svého
+												účtu.</li>
+											<li>Otevřete detail registrace.</li>
+											<li>Zvolte možnost změny platební
+												metody.</li>
+											<li>Vyberte novou platební metodu a změnu potvrďte.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-17">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Jak upravit údaje v registraci
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Některé osobní údaje je možné
-													upravit přímo v detailu registrace.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Přihlaste se do svého
-														účtu.</li>
-													<li>Otevřete svou registraci.</li>
-													<li>Upravte dostupné údaje.</li>
-													<li>Změny
-														uložte.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Jak upravit údaje v registraci</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-17" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Některé osobní údaje je možné
+											upravit přímo v detailu registrace.</div>
+										<ul class="infoAccordion__list">
+											<li>Přihlaste se do svého
+												účtu.</li>
+											<li>Otevřete svou registraci.</li>
+											<li>Upravte dostupné údaje.</li>
+											<li>Změny
+												uložte.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-18">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Co dělat
-											při chybné platbě
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Pokud při platbě došlo k chybě, nejprve
-													zkontrolujte stav své registrace.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Ověřte, zda nebyla platba
-														přesto přijata.</li>
-													<li>Zkontrolujte potvrzovací e-mail.</li>
-													<li>Při
-														přetrvávajícím problému kontaktujte podporu.</li>
-													<li>Neprovádějte opakovanou
-														platbu bez ověření stavu.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Co dělat
+											při chybné platbě</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-18" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Pokud při platbě došlo k chybě, nejprve
+											zkontrolujte stav své registrace.</div>
+										<ul class="infoAccordion__list">
+											<li>Ověřte, zda nebyla platba
+												přesto přijata.</li>
+											<li>Zkontrolujte potvrzovací e-mail.</li>
+											<li>Při
+												přetrvávajícím problému kontaktujte podporu.</li>
+											<li>Neprovádějte opakovanou
+												platbu bez ověření stavu.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-19">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Kde najdu
-											potvrzení o registraci
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Potvrzení registrace je dostupné po
-													přihlášení do registračního systému.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Přihlaste se do svého
-														účtu.</li>
-													<li>Otevřete detail registrace.</li>
-													<li>Zkontrolujte stav registrace a
-														platby.</li>
-													<li>Potvrzení bývá zároveň zasláno na registrační e-mail.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Kde najdu
+											potvrzení o registraci</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-19" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Potvrzení registrace je dostupné po
+											přihlášení do registračního systému.</div>
+										<ul class="infoAccordion__list">
+											<li>Přihlaste se do svého
+												účtu.</li>
+											<li>Otevřete detail registrace.</li>
+											<li>Zkontrolujte stav registrace a
+												platby.</li>
+											<li>Potvrzení bývá zároveň zasláno na registrační e-mail.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-20">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Ověření identity při registraci
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													V některých případech může být
-													potřeba ověřit identitu závodníka.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Používejte správné osobní
-														údaje.</li>
-													<li>Jméno a datum narození musí odpovídat závodníkovi.</li>
-													<li>Při
-														výdeji startovního čísla může být vyžadován doklad totožnosti.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Ověření identity při registraci</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-20" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">V některých případech může být
+											potřeba ověřit identitu závodníka.</div>
+										<ul class="infoAccordion__list">
+											<li>Používejte správné osobní
+												údaje.</li>
+											<li>Jméno a datum narození musí odpovídat závodníkovi.</li>
+											<li>Při
+												výdeji startovního čísla může být vyžadován doklad totožnosti.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 							<div class="infoAccordion">
-								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false">
+								<button class="infoAccordion__toggle js-info-accordion" type="button" aria-expanded="false" aria-controls="practical-21">
 									<span class="infoAccordion__body">
-										<span class="infoAccordion__title">
-											Jak získat vrácení peněz
-										</span>
-
-										<span class="infoAccordion__content">
-											<span class="infoAccordion__contentInner">
-												<span class="infoAccordion__text">
-													Možnost vrácení startovného se řídí
-													podmínkami registrace a storna.
-												</span>
-												<ul class="infoAccordion__list">
-													<li>Zkontrolujte storno podmínky
-														závodu.</li>
-													<li>Kontaktujte pořadatele včas před termínem závodu.</li>
-													<li>Uveďte
-														údaje potřebné k dohledání registrace.</li>
-													<li>Vrácení peněz závisí na
-														konkrétních podmínkách registrace.</li>
-												</ul>
-											</span>
-										</span>
+										<span class="infoAccordion__title">Jak získat vrácení peněz</span>
 									</span>
-
-									<span class="infoAccordion__icon">
+									<span class="infoAccordion__icon" aria-hidden="true">
 										<svg width="18" height="17" viewBox="0 0 18 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-											<path d="M9.9 0v15.129a.9.9 0 01-1.8 0V0h1.8z" fill="#DFE5F1" />
-											<path d="M10.15 15.254L1.173 5.727a1.84 1.84 0 000 2.492l7.801 8.28 1.174-1.245z" fill="#DFE5F1" />
-											<path d="M7.85 15.254l8.976-9.527a1.84 1.84 0 010 2.492L9.025 16.5 7.85 15.255z" fill="#DFE5F1" />
-										</svg> </span>
+											<path d="M9.89989 7.86805e-07L9.89989 15.1286C9.89989 15.6256 9.49695 16.0286 8.99989 16.0286C8.50283 16.0286 8.09989 15.6256 8.09989 15.1286L8.09989 7.08124e-07L9.89989 7.86805e-07Z" fill="#DFE5F1" />
+											<path d="M10.1492 15.2539L1.17379 5.72748C0.52552 6.41554 0.525519 7.53112 1.17378 8.21918L8.97537 16.4998L10.1492 15.2539Z" fill="#DFE5F1" />
+											<path d="M7.85082 15.2539L16.8262 5.72748C17.4745 6.41555 17.4745 7.53112 16.8262 8.21919L9.0246 16.4998L7.85082 15.2539Z" fill="#DFE5F1" />
+										</svg>
+									</span>
 								</button>
+
+								<div class="infoAccordion__content" id="practical-21" inert>
+									<div class="infoAccordion__contentInner">
+										<div class="infoAccordion__text">Možnost vrácení startovného se řídí
+											podmínkami registrace a storna.</div>
+										<ul class="infoAccordion__list">
+											<li>Zkontrolujte storno podmínky
+												závodu.</li>
+											<li>Kontaktujte pořadatele včas před termínem závodu.</li>
+											<li>Uveďte
+												údaje potřebné k dohledání registrace.</li>
+											<li>Vrácení peněz závisí na
+												konkrétních podmínkách registrace.</li>
+										</ul>
+									</div>
+								</div>
 							</div>
 						</div>
 					</div>
@@ -1615,13 +1529,12 @@
 			</div>
 		</footer>
 	</div>
-	<script defer src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-	<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-gpx/2.1.2/gpx.js"></script>
 
-	<!-- <script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/locales/cs.js"></script> -->
-	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@latest/dist/leaflet-gesture-handling.min.js"></script>
+	<script src="https://unpkg.com/@raruto/leaflet-gesture-handling@1.4.4/dist/leaflet-gesture-handling.min.js"></script>
 
 	<script src="js/leaflet-fullscreen/Control.FullScreen.js"></script>
 	<script defer src="js/scripts.js"></script>

@@ -1,42 +1,45 @@
-tablesWrap();
-iframesWrap();
+function initContent(root = document) {
+  if (!root || !root.querySelectorAll) return;
 
-// TABLE (wysiwyg editor) responsive
-function tablesWrap() {
-  var contentTables = document.querySelectorAll(".o-content table"),
-    i;
-
-  for (i = 0; i < contentTables.length; ++i) {
-    contentTables[i].classList.add("table");
-
-    var contentTableWrap = document.createElement("div");
-
-    contentTableWrap.classList.add("table-responsive");
-
-    contentTables[i].parentNode.insertBefore(
-      contentTableWrap,
-      contentTables[i]
-    );
-
-    contentTableWrap.appendChild(contentTables[i]);
+  // Kořenem může být i samotné nově přidané tlačítko.
+  function each(selector, callback) {
+    if (root.matches && root.matches(selector)) callback(root);
+    root.querySelectorAll(selector).forEach(callback);
   }
+
+  each(".js-info-accordion", initInfoAccordion);
+  each(".js-results-row", (button) => {
+    button.addEventListener("click", toggleResultsRow);
+  });
+
+  each('[data-tooltip]:not([data-bs-toggle="tooltip"])', (element) => {
+    element.classList.add("resultsTooltip");
+  });
+
+  if (window.bootstrap && window.bootstrap.Tooltip) {
+    each('[data-bs-toggle="tooltip"]', (element) => {
+      window.bootstrap.Tooltip.getOrCreateInstance(element);
+    });
+  }
+
+  each(".o-content table, .infoAccordion__text table", (table) => {
+    table.classList.add("table");
+    if (table.parentElement && table.parentElement.classList.contains("table-responsive")) return;
+    wrapContent(table, "table-responsive");
+  });
+
+  each(".o-content iframe", (iframe) => {
+    if (iframe.closest(".ratio, .infoAccordion__text")) return;
+    iframe.removeAttribute("height");
+    iframe.removeAttribute("width");
+    wrapContent(iframe, "ratio ratio-16x9");
+  });
 }
 
-// IFRAME youtube/google (wysiwyg editor) responsive
-function iframesWrap() {
-  var contentIframes = document.querySelectorAll(".o-content iframe"),
-    i;
-
-  for (i = 0; i < contentIframes.length; ++i) {
-    contentIframes[i].removeAttribute("height");
-    contentIframes[i].removeAttribute("width");
-
-    var iframeWrap = document.createElement("div");
-    iframeWrap.classList.add("ratio");
-    iframeWrap.classList.add("ratio-16x9");
-
-    contentIframes[i].parentNode.insertBefore(iframeWrap, contentIframes[i]);
-
-    iframeWrap.appendChild(contentIframes[i]);
-  }
+function wrapContent(element, className) {
+  if (!element.parentNode) return;
+  const wrapper = document.createElement("div");
+  wrapper.className = className;
+  element.parentNode.insertBefore(wrapper, element);
+  wrapper.appendChild(element);
 }

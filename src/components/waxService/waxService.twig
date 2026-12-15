@@ -114,16 +114,16 @@
 
         <div class="col-lg-6">
           <div class="d-flex flex-column gap-2">
-            {% include "@components/infoAccordion/infoAccordion.twig" with {
+            {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "wax-1",
             title: "ČEZ Jizerská 50", text: "Kompletní příprava lyží zahrnuje
             čištění skluznice, volbu vhodného vosku podle aktuálních podmínek a
             finální vykartáčování před závodem." } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title:
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "wax-2", title:
             "Jizerská 25 & Bedřichovská 30", open: true, text: "Ošetření
             skluzných zón optimální variantou skluzného vosku včetně struktury.
             Aplikace ideálního stoupacího vosku nebo ošetření stoupacích pásů."
             } %} {% include "@components/infoAccordion/infoAccordion.twig" with
-            { title: "Jizerská 10 & Jizerská 17", text: "Servis je přizpůsoben
+            { panelId: "wax-3", title: "Jizerská 10 & Jizerská 17", text: "Servis je přizpůsoben
             kratším tratím a aktuální předpovědi. Součástí je příprava
             skluznice, kontrola stoupací zóny a doporučení vhodného mazání." }
             %}
@@ -138,15 +138,15 @@
 
         <div class="col-lg-6">
           <div class="d-flex flex-column gap-2">
-            {% include "@components/infoAccordion/infoAccordion.twig" with {
+            {% include "@components/infoAccordion/infoAccordion.twig" with { panelId: "wax-4",
             title: "ČEZ Jizerská 50", text: "Lyže je možné předat v servisním
             místě SWIX v Bedřichově nejpozději večer před závodem. Přesný čas
             předání obdržíte po dokončení objednávky." } %} {% include
-            "@components/infoAccordion/infoAccordion.twig" with { title:
+            "@components/infoAccordion/infoAccordion.twig" with { panelId: "wax-5", title:
             "Jizerská 25 & Bedřichovská 30", open: true, text: "Lyže přijímáme
             den před závodem ve vyznačeném servisním stanu v areálu Bedřichov.
             Hotové lyže budou připraveny k vyzvednutí před startem." } %} {%
-            include "@components/infoAccordion/infoAccordion.twig" with { title:
+            include "@components/infoAccordion/infoAccordion.twig" with { panelId: "wax-6", title:
             "Jizerská 10 & Jizerská 17", text: "Předání probíhá na označeném
             výdejním místě podle pokynů v potvrzení objednávky. Doporučujeme
             dorazit s dostatečným předstihem." } %}
