@@ -1,0 +1,43 @@
+{% extends "@components/base/base.twig" %}
+{% set title = "13.1_gallery-locked" %}
+
+{% block main %}
+{% set pageHeading = "Galerie" %}
+<h1 class="visually-hidden d-lg-none">{{ pageHeading }}</h1>
+
+<section
+  class="subpageHero d-lg-flex d-none"
+  style="background-image: url('images/content/archive.png')"
+>
+  <div class="container">
+    <div class="subpageHero__content">
+      <h1 class="h1 mb-4">{{ pageHeading }}</h1>
+    </div>
+  </div>
+</section>
+
+{% include "@components/galleryDetail/galleryDetail-password.twig" with {
+  galleryName: "T-Mobile Jizerská firemní štafeta",
+  passwordError: false
+} %}
+
+{# Statická ukázka chybového stavu bez odesílání hesla. #}
+<script>
+  const galleryPassword = document.querySelector(".galleryDetail #pwd");
+  function showGalleryError(event) {
+    event.preventDefault();
+    const message = document.getElementById("pwd-error");
+    message.textContent = galleryPassword.validity.valueMissing
+      ? "Zadejte heslo."
+      : "Heslo není správné.";
+    message.hidden = false;
+    galleryPassword.closest(".formField").classList.add("formField--error");
+    galleryPassword.setAttribute("aria-invalid", "true");
+    galleryPassword.setAttribute("aria-describedby", message.id);
+    galleryPassword.value = "";
+    galleryPassword.focus();
+  }
+  galleryPassword.addEventListener("invalid", showGalleryError);
+  galleryPassword.form.addEventListener("submit", showGalleryError);
+</script>
+{% endblock %}

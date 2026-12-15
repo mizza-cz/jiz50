@@ -54,48 +54,103 @@
 
 /* gallery mosaic */
 
+.galleryDetail > .container {
+  container-type: inline-size;
+}
+
 .galleryDetail__grid {
+  --gallery-gap: 1.5rem;
+  --gallery-columns: 4;
+
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--gallery-columns), minmax(0, 1fr));
+  // Výška řádku vychází z šířky jednoho sloupce v poměru 1 : 1,15.
+  grid-auto-rows: calc(
+    ((100cqw + var(--gallery-gap)) / var(--gallery-columns) - var(--gallery-gap)) * 1.15
+  );
   grid-auto-flow: dense;
-  gap: 24px;
+  gap: var(--gallery-gap);
 
   @include media-breakpoint-down(md) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
+    --gallery-columns: 2;
+    --gallery-gap: 1rem;
   }
 }
 
 .galleryDetail__item {
   display: block;
-
-  aspect-ratio: 1 / 1.15;
-
+  min-width: 0;
+  min-height: 0;
   overflow: hidden;
   border-radius: 0 0 6px 0;
-  width: 100%;
-  height: 100%;
+
   img {
     display: block;
-
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
     transition: transform 0.25s ease;
   }
 
-  &:hover {
-    img {
-      transform: scale(1.03);
-    }
+  &:hover img {
+    transform: scale(1.03);
+  }
+
+  &--wide,
+  &.pos-2-1,
+  &.pos-2-2 {
+    grid-column: span 2;
+  }
+
+  &--tall,
+  &.pos-1-2,
+  &.pos-2-2 {
+    grid-row: span 2;
   }
 }
 
-.galleryDetail__item--wide {
-  grid-column: span 2;
-  aspect-ratio: 2 / 1.15;
+/* locked gallery */
+
+.galleryDetail > .container:first-child {
+  margin-top: 40px;
+  overflow-wrap: anywhere;
+
+  @include media-breakpoint-down(lg) {
+    margin-top: 16px;
+  }
+}
+
+.galleryDetail .col-lg-6 {
+  p {
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  form {
+    max-width: 28rem;
+  }
+
+  .formField {
+    margin-bottom: 0;
+  }
+
+  .formField__message--error {
+    color: var(--color-red);
+  }
+
+  .button-primary {
+    background-color: var(--color-accent);
+
+    &:hover,
+    &:focus-visible {
+      background-color: var(--color-accent-dark);
+    }
+
+    @include media-breakpoint-down(sm) {
+      width: 100%;
+      justify-content: center;
+    }
+  }
 }
 
 /* bottom galleries */
