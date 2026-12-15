@@ -1,13 +1,16 @@
 {% extends "@components/base/base.twig" %} {% set title =
 "09.0_practical-information" %} {% block main %}
 
+{% set pageHeading = "Pro závodníky" %}
+<h1 class="visually-hidden d-lg-none">{{ pageHeading }}</h1>
+
 <section
   class="subpageHero d-lg-flex d-none"
   style="background-image: url('images/content/archive.png')"
 >
   <div class="container">
     <div class="subpageHero__content">
-      <h1 class="h1 mb-4">Pro závodníky</h1>
+      <h1 class="h1 mb-4">{{ pageHeading }}</h1>
       <div class="subtitle-primary">
         Vše důležité před závodem, během něj i po jeho skončení.
       </div>

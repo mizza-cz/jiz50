@@ -1,13 +1,16 @@
 {% extends "@components/base/base.twig" %} {% set title = "06.0_competitions" %}
 {% block main %}
 
+{% set pageHeading = "Závody" %}
+<h1 class="visually-hidden d-lg-none">{{ pageHeading }}</h1>
+
 <section
   class="subpageHero d-lg-flex d-none pt-17"
   style="background-image: url('images/content/archive.png')"
 >
   <div class="container">
     <div class="subpageHero__content">
-      <h1 class="h1 mb-4">Závody</h1>
+      <h1 class="h1 mb-4">{{ pageHeading }}</h1>
     </div>
   </div>
 </section>

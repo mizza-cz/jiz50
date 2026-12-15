@@ -1,6 +1,9 @@
 {% extends "@components/base/base.twig" %} {% set title = "19.0_smart-track" %}
 {% block main %}
 
+{% set pageHeading = "Chytrá stopa" %}
+<h1 class="visually-hidden d-lg-none">{{ pageHeading }}</h1>
+
 <section
   class="subpageHero smartTrackHero d-lg-flex d-none"
   style="background-image: url('images/content/archive.png')"
@@ -11,7 +14,7 @@
         class="d-flex justify-content-between gap-4 align-items-end flex-wrap"
       >
         <div class="">
-          <h1 class="h1 mb-4">Chytrá stopa</h1>
+          <h1 class="h1 mb-4">{{ pageHeading }}</h1>
 
           <div class="subtitle-primary">
             Aktuální podmínky na trase díky T-Mobile
