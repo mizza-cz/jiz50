@@ -798,3 +798,181 @@ body.is-search-open {
     overflow: hidden;
   }
 }
+
+/* Mobile menu actions */
+.mobileFooter {
+  display: none;
+  flex: none;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 -8px;
+  padding: 16px;
+  padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  background: var(--color-primary);
+
+  &__register {
+    flex: 1 1 calc(50% - 36px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    min-height: 48px;
+    padding: 10px 8px;
+    border-radius: 2px 2px 16px 2px;
+    background: var(--color-white);
+    color: var(--color-primary);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+
+    &:hover {
+      background: var(--color-light-gray);
+    }
+
+    &:has(> .mobileFooter__icon) {
+      color: var(--color-white);
+      background: var(--color-accent);
+
+      &:hover {
+        background: var(--color-accent-dark);
+      }
+    }
+  }
+
+  &__icon {
+    flex: none;
+    width: 20px;
+    height: 20px;
+  }
+
+  &__language {
+    display: block;
+    flex: 0 0 56px;
+    height: auto;
+    margin-left: auto;
+
+    summary {
+      height: 100%;
+      min-height: 48px;
+      justify-content: center;
+    }
+
+    .headerActions__language-list {
+      top: auto;
+      bottom: calc(100% + 8px);
+      right: 0;
+      max-height: 50vh;
+      overflow-y: auto;
+
+      a {
+        min-height: 44px;
+      }
+    }
+  }
+
+  &__register:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--color-tertiary);
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 419px) {
+    padding-inline: 8px;
+
+    &__register {
+      font-size: 13px;
+      padding-inline: 4px;
+    }
+
+    &__icon {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+
+@include media-breakpoint-down(xl) {
+  .headerNav__menu {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: 24px;
+  }
+
+  .headerNav__link {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 359px) {
+    .headerNav__menu .headerNav__link {
+      font-size: 20px;
+    }
+  }
+}
+
+// Velikost navigace se řídí prostorem zbývajícím vedle tlačítek z CMS.
+@include media-breakpoint-up(xl) {
+  .headerNav {
+    container: header-nav / inline-size;
+    flex: 1;
+    margin-right: 8px;
+  }
+
+  .headerActions {
+    max-width: calc(100% - 45rem);
+
+    .button-secondary {
+      min-width: min-content;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.25;
+      min-height: 36px;
+    }
+  }
+
+  @include media-breakpoint-down(xxl) {
+    .headerActions {
+      gap: 8px;
+
+      .button-secondary {
+        display: flex !important;
+        padding-inline: 10px;
+        font-size: 13px;
+      }
+    }
+  }
+
+  @container header-nav (max-width: 68rem) {
+    .headerNav__link {
+      padding-inline: 6px;
+      gap: 4px;
+
+      &::before {
+        flex-basis: 10px;
+        width: 10px;
+      }
+    }
+  }
+
+  @container header-nav (max-width: 56rem) {
+    .headerNav__link {
+      font-size: 14px;
+
+      &::before {
+        display: none;
+      }
+    }
+  }
+
+  @container header-nav (max-width: 48rem) {
+    .headerNav__link {
+      text-transform: none;
+      padding-inline: 4px;
+    }
+  }
+}

@@ -1,3 +1,30 @@
+{% set headerButtons = [
+  { title: "Registrovat se", url: "https://sportid.online/", sportId: true },
+  { title: "Dárkový poukaz", url: "08.0_gift-voucher.html" }
+] %}
+{% set languageMenu %}
+  <summary class="d-flex align-items-center gap-1">
+    CS
+    <img
+      src="images/ico/chevron-down.svg"
+      width="16"
+      height="16"
+      class="object-fit-contain"
+      alt=""
+    />
+  </summary>
+  <ul class="headerActions__language-list">
+    <li>
+      <a class="active" href="#" aria-current="true">CS</a>
+    </li>
+    <li>
+      <a href="#">EN</a>
+    </li>
+    <li>
+      <a href="#">DE</a>
+    </li>
+  </ul>
+{% endset %}
 <header class="header">
   <div class="container-full">
     <div class="header__inner">
@@ -176,51 +203,34 @@
             </div>
           </li>
         </ul>
-        <!-- <div class="mobileFooter">
-          <a href="#" class="mobileFooter__register">
-            <span class="mobileFooter__icon">ID</span>
-            REGISTROVAT SE
+        <div class="mobileFooter">
+          {% for item in headerButtons %}
+          <a href="{{ item.url }}" class="mobileFooter__register">
+            {% if item.sportId %}
+            <img class="mobileFooter__icon" src="images/ico/sportid.svg" alt="" />
+            {% endif %}
+            {{ item.title }}
           </a>
+          {% endfor %}
 
-          <a href="#" class="mobileFooter__next">
-            <span></span>
-          </a>
-
-          <button class="mobileFooter__language" type="button">
-            CS
-            <span></span>
-          </button>
-        </div> -->
+          <details class="headerActions__language mobileFooter__language">
+            {{ languageMenu }}
+          </details>
+        </div>
       </nav>
 
       <div class="headerActions">
-        <a href="#" class="button-secondary py-1 d-xxl-flex d-none">
-          <img src="images/ico/sportid.svg" alt="id" />
-          Registrovat se
+        {% for item in headerButtons %}
+        <a href="{{ item.url }}" class="button-secondary py-1 d-xxl-flex d-none">
+          {% if item.sportId %}
+          <img src="images/ico/sportid.svg" alt="" />
+          {% endif %}
+          {{ item.title }}
         </a>
+        {% endfor %}
 
         <details class="headerActions__language d-xl-flex d-none">
-          <summary class="d-flex align-items-center gap-1">
-            CS
-            <img
-              src="images/ico/chevron-down.svg"
-              width="16"
-              height="16"
-              class="object-fit-contain"
-              alt="ico"
-            />
-          </summary>
-          <ul class="headerActions__language-list">
-            <li>
-              <a class="active" href="#">CS</a>
-            </li>
-            <li>
-              <a href="#">EN</a>
-            </li>
-            <li>
-              <a href="#">DE</a>
-            </li>
-          </ul>
+          {{ languageMenu }}
         </details>
 
         <button
