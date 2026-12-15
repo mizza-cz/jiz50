@@ -57,6 +57,9 @@
     <div class="base">
       {% include "@components/header/header.twig" %}
       <main class="main" aria-label="Hlavní obsah">
+        {% if flashes|length %}
+        {% include "@components/flash/flash.twig" %}
+        {% endif %}
         {% block main %}{% endblock %} {% include
         "@components/partners/partners.twig" %} {% include
         "@components/pubs/pubs.twig" %}

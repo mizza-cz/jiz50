@@ -1,0 +1,17 @@
+{% set flashLabels = {
+  info: "Informace",
+  success: "Potvrzení",
+  warning: "Upozornění",
+  error: "Chyba"
+} %}
+<div class="container my-4" role="status">
+  {% for flash in flashes %}
+  {% set type = flash.type in ["info", "success", "warning", "error"] ? flash.type : "info" %}
+  <div class="flash flash--{{ type }} {{ type }}">
+    <strong>
+      <span class="visually-hidden">{{ flashLabels[type] }}. </span>
+      {{ flash.message | escape }}
+    </strong>
+  </div>
+  {% endfor %}
+</div>

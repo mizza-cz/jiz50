@@ -1,0 +1,12 @@
+{% extends "@components/base/base.twig" %}
+{% set title = "20.0_alerts" %}
+{% set flashes = [
+  { type: "info", message: "Startovní číslo si můžete vyzvednout od pátku v registračním centru v Bedřichově." },
+  { type: "success", message: "Objednávku jsme přijali. Potvrzení jsme vám poslali e-mailem." },
+  { type: "warning", message: "Platbu zatím neevidujeme. Pokud jste platili převodem, může její připsání trvat až dva pracovní dny. Do té doby prosím platbu neopakujte." },
+  { type: "error", message: "Vyplňte prosím e-mailovou adresu." }
+] %}
+
+{% block main %}
+<h1 class="visually-hidden">Ukázky oznámení</h1>
+{% endblock %}
