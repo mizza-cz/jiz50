@@ -200,11 +200,12 @@ function initRouteMap(routeMapElement, gpxDocument, config) {
     })
     .addTo(map);
 
-  // Static previews can display the GPX route without Mapy tiles.
-  if (config.mapyApiKey) {
+  const mapyApiKey = (config.mapyApiKey || "").trim();
+
+  if (mapyApiKey) {
     const TILE_URL =
       "https://api.mapy.cz/v1/maptiles/winter/256/{z}/{x}/{y}?apikey=" +
-      encodeURIComponent(config.mapyApiKey);
+      encodeURIComponent(mapyApiKey);
 
     L.tileLayer(TILE_URL, {
       minZoom: 6,
@@ -237,6 +238,13 @@ function initRouteMap(routeMapElement, gpxDocument, config) {
     });
 
     new LogoControl().addTo(map);
+  } else {
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      minZoom: 6,
+      maxZoom: 19,
+      attribution:
+        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    }).addTo(map);
   }
 
   map.on("popupopen", function (e) {
