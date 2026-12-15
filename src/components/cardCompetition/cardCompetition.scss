@@ -74,12 +74,20 @@
 
 .cardCompetition__body {
   margin-top: 10px;
+
+  @include media-breakpoint-only(xl) {
+    .h3 {
+      font-size: 2.25vw;
+    }
+  }
 }
 
 .cardCompetition__bottom {
   display: flex;
   align-items: center;
   gap: 4px;
+  width: 100%;
+
   .tag-secondary {
     flex: 0 0 auto;
   }
@@ -87,13 +95,39 @@
 
 .cardCompetition__progress {
   position: relative;
-  flex: 1 1 auto;
-  height: 17px;
+  flex: 1;
+  max-width: 180px;
+  height: 16px;
   overflow: hidden;
-  img {
-    width: 100%;
+  border: 1px solid var(--color-icon-tertiary);
+  border-radius: 6px;
+  background: var(--color-white);
+
+  // Starší šablony stále obsahují statický obrázek.
+  > img {
+    display: none;
+  }
+
+  &::before {
+    content: "";
+    display: block;
+    width: clamp(0%, var(--progress, 0%), 100%);
     height: 100%;
-    object-fit: contain;
+    background: var(--color-tertiary);
+  }
+
+  // Šachovnicový okraj podle původního SVG.
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: calc(100% - var(--progress, 0%));
+    width: min(6px, 100% - var(--progress, 0%));
+    height: 100%;
+    background: conic-gradient(
+      var(--color-white) 25%, transparent 0 50%,
+      var(--color-white) 0 75%, transparent 0
+    ) center / 6px 6px;
   }
 }
 
@@ -112,10 +146,9 @@
 
   flex: 0 0 auto;
 }
-.cardCompetition--featured {
-  .cardCompetition__media {
-    aspect-ratio: 1.35 / 1;
-  }
+
+.cardCompetition--main {
+  aspect-ratio: 1.35 / 1;
 
   .cardCompetition__content {
     padding: 20px;
@@ -131,8 +164,7 @@
   }
 
   .cardCompetition__bottom {
-    flex: 1 1 auto;
-
+    flex: 1 1 220px;
     max-width: 260px;
     margin-top: 0;
     margin-left: auto;
@@ -149,7 +181,7 @@
     }
 
     .cardCompetition__bottom {
-      width: 100%;
+      flex: 0 0 auto;
       max-width: none;
       margin-left: 0;
     }

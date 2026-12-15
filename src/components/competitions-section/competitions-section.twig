@@ -34,9 +34,12 @@
         </div>
       </div>
 
-      {% for i in 1..8 %}
+      {% for percent in [0, 25, 75, 100, 12, 48, 92, null] %}
       <div class="col-xl-3 col-md-6">
-        {% include "@components/cardCompetition/cardCompetition.twig" %}
+        {% include "@components/cardCompetition/cardCompetition.twig" with {
+          occupancy: percent,
+          soldOut: percent is null
+        } %}
       </div>
       {% endfor %}
       <div class="col-xl-3 col-md-6">

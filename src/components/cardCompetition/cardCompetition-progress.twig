@@ -1,0 +1,14 @@
+<div class="cardCompetition__bottom">
+  {% if soldOut %}
+  <div class="tag-secondary">Vyprodáno</div>
+  {% else %}
+  {% set progress = occupancy is defined ? occupancy : 48 %}
+  <div class="tag-secondary">Obsazenost {{ progress }}%</div>
+  <div
+    class="cardCompetition__progress"
+    style="--progress: {{ progress }}%"
+    data-progress="{{ progress }}"
+    aria-hidden="true"
+  ></div>
+  {% endif %}
+</div>
