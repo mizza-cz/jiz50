@@ -329,7 +329,7 @@
 						</p>
 
 						<h5>Dostal jsi startovné jako dárek?</h5>
-						<a href="#" class="button-primary py-2 mt-4"> Zaregistruj se zde </a>
+						<a href="#" class="button-primary py-2 mt-4 bg-accent"> Zaregistruj se zde </a>
 					</div>
 
 					<div class="giftVoucher__order">
@@ -344,11 +344,11 @@
 
 						<form class="giftVoucherForm" action="#" method="post">
 							<div class="formSelect w-100 mb-6">
-								<select class="js-select" name="race" data-placeholder="Vyberte závod">
+								<select class="js-select" name="race" data-placeholder="Vyberte závod" aria-label="Vyberte závod" required>
 									<option></option>
-									<option value="50">Jizerská 50 | 2026</option>
-									<option value="25">Jizerská 25 | 2026</option>
-									<option value="10">Jizerská 10 | 2026</option>
+									<option value="50" data-price="2 359 Kč">Jizerská 50 | 2026</option>
+									<option value="25" data-price="2 359 Kč">Jizerská 25 | 2026</option>
+									<option value="10" data-price="1 900 Kč">Jizerská 10 | 2026</option>
 								</select>
 							</div>
 
@@ -378,19 +378,22 @@
 								</label>
 
 								<div class="formField__control">
-									<input class="formField__input" id="gift-message" name="message" type="text" maxlength="40" />
+									<input class="formField__input" id="gift-message" name="message" type="text" maxlength="40" aria-describedby="gift-message-hint" />
+								</div>
+								<div class="formField__message" id="gift-message-hint">
+									Nevkládejte do vzkazu emotikony. Na poukazu se nemusí zobrazit správně.
 								</div>
 							</div>
 
-							<div class="formField formField--error">
-								<label class="formField__label" for="gift-email"> Váš E-mail </label>
+							<div class="formField">
+								<label class="formField__label" for="gift-email">Váš e-mail</label>
 
 								<div class="formField__control">
-									<input class="formField__input" id="gift-email" type="email" />
+									<input class="formField__input" id="gift-email" name="email" type="email" autocomplete="email" aria-describedby="gift-email-error" required />
 								</div>
 
-								<div class="formField__message formField__message--error">
-									Tady se objeví chybová hláška
+								<div class="formField__message formField__message--error" id="gift-email-error" hidden>
+									Zadejte platnou e-mailovou adresu.
 								</div>
 							</div>
 
@@ -412,13 +415,121 @@
 									zpracování dárkového certifikátu.
 								</span>
 							</label>
-							<button class="button-primary py-2 w-100 justify-content-center bg-accent" type="submit">
+							<button class="button-primary py-2 w-100 justify-content-center bg-accent" type="submit" aria-haspopup="dialog" aria-controls="gift-recap">
 								Objednat
 							</button>
 						</form>
 					</div>
 				</div>
 			</section>
+			<div class="modal fade giftVoucherRecap" id="gift-recap" tabindex="-1" aria-labelledby="gift-recap-title" aria-hidden="true">
+				<div class="modal-dialog modal-dialog-centered">
+					<div class="modal-content p-lg-8 p-6">
+						<button type="button" class="giftVoucherRecap__close" data-bs-dismiss="modal" aria-label="Zavřít">
+							<img src="images/ico/close.svg" width="24" height="24" alt="" />
+						</button>
+						<h3 id="gift-recap-title">Rekapitulace objednávky</h3>
+
+						<dl>
+							<div>
+								<dt class="formField__label">Závod</dt>
+								<dd class="fw-medium" data-recap="race"></dd>
+							</div>
+							<div>
+								<dt class="formField__label">Obdarovaný</dt>
+								<dd class="fw-medium" data-recap="recipient"></dd>
+							</div>
+							<div>
+								<dt class="formField__label">Vzkaz na poukaz</dt>
+								<dd class="fw-medium" data-recap="message"></dd>
+							</div>
+							<div>
+								<dt class="formField__label">Nakupující</dt>
+								<dd class="fw-medium" data-recap="buyer"></dd>
+							</div>
+							<div>
+								<dt class="formField__label">E-mail</dt>
+								<dd class="fw-medium" data-recap="email"></dd>
+							</div>
+							<div>
+								<dt class="formField__label">Telefon</dt>
+								<dd class="fw-medium" data-recap="phone"></dd>
+							</div>
+							<div class="giftVoucherRecap__total">
+								<dt>Celkem k úhradě</dt>
+								<dd data-recap="price"></dd>
+							</div>
+						</dl>
+
+						<div class="giftVoucherRecap__actions">
+							<button type="button" class="button-primary bg-accent" id="gift-confirm">
+								Potvrdit a zaplatit
+							</button>
+							<button type="button" class="button-secondary" data-bs-dismiss="modal">
+								Upravit
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+			<script>
+				document.addEventListener("DOMContentLoaded", function() {
+					const form = document.querySelector(".giftVoucherForm");
+					const recap = document.getElementById("gift-recap");
+					const modal = bootstrap.Modal.getOrCreateInstance(recap);
+					const email = form.elements.email;
+					const notice = document.createElement("p");
+					notice.setAttribute("role", "status");
+					notice.className = "mt-4";
+					notice.hidden = true;
+					recap.querySelector(".modal-content").appendChild(notice);
+
+					function validateEmail() {
+						const invalid = !email.validity.valid;
+						email.closest(".formField").classList.toggle("formField--error", invalid);
+						document.getElementById("gift-email-error").hidden = !invalid;
+						email.setAttribute("aria-invalid", String(invalid));
+					}
+
+					email.addEventListener("blur", validateEmail);
+					email.addEventListener("invalid", function(event) {
+						event.preventDefault();
+						validateEmail();
+						if (form.querySelector(":invalid") === email) email.focus();
+					});
+					email.addEventListener("input", function() {
+						if (email.getAttribute("aria-invalid") === "true") validateEmail();
+					});
+
+					form.addEventListener("submit", function(event) {
+						event.preventDefault();
+						const values = new FormData(form);
+						const race = form.elements.race.selectedOptions[0];
+						values.set("race", race.textContent);
+						values.set("price", race.dataset.price);
+
+						recap.querySelectorAll("[data-recap]").forEach(function(field) {
+							field.textContent = values.get(field.dataset.recap).trim() || "Neuvedeno";
+						});
+						notice.hidden = true;
+						modal.show();
+					});
+
+					recap.addEventListener("hidden.bs.modal", function() {
+						form.querySelector('[type="submit"]').focus();
+					});
+
+					document.getElementById("gift-confirm").addEventListener("click", function() {
+						notice.hidden = false;
+						notice.textContent = "Toto je ukázka. Objednávka nebyla odeslána a platba neproběhla.";
+						notice.scrollIntoView({
+							block: "nearest"
+						});
+					});
+				});
+			</script>
 			<section class="partners">
 				<div class="container">
 					<div class="partners__inner">

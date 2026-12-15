@@ -221,3 +221,136 @@
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
+
+.giftVoucherForm {
+  .formField__message {
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .formField__message:not(.formField__message--error):not(.formField__message--success) {
+    color: #606071;
+  }
+
+  .formField__message--error {
+    color: var(--color-red);
+  }
+}
+
+.giftVoucherRecap {
+  --bs-modal-width: 35rem;
+  --bs-modal-bg: var(--color-white);
+  --bs-modal-color: var(--color-primary);
+  --bs-modal-border-radius: 0 0 1.5rem 0;
+  --bs-modal-border-width: 0;
+  --bs-modal-border-color: transparent;
+
+  .modal-content {
+    min-width: 0;
+    box-shadow: 0 12px 48px rgba(0, 32, 55, 0.18);
+  }
+
+  h3 {
+    margin: 0 0 24px;
+    padding-right: 36px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  &__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      background-color: var(--color-bg-50);
+    }
+  }
+
+  dl {
+    margin: 0 0 24px;
+
+    > div {
+      display: grid;
+      grid-template-columns: 35% minmax(0, 1fr);
+      align-items: baseline;
+      gap: 12px;
+      padding: 12px 0;
+      border-top: 1px solid var(--color-light-gray);
+    }
+  }
+
+  dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+    line-height: 1.35;
+  }
+
+  dl > .giftVoucherRecap__total {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0 0;
+    border-color: var(--border-dark);
+    font-weight: 700;
+
+    dd {
+      font-size: 24px;
+      white-space: nowrap;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: 12px;
+
+    .button-primary,
+    .button-secondary {
+      justify-content: center;
+    }
+
+    .button-primary {
+      flex: 1;
+
+      &:hover,
+      &:focus-visible {
+        background-color: var(--color-accent-dark) !important;
+      }
+    }
+  }
+
+  @include media-breakpoint-down(sm) {
+    h3 {
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+
+    dl > div {
+      grid-template-columns: 1fr;
+      gap: 4px;
+      padding: 8px 0;
+    }
+
+    &__actions {
+      flex-direction: column;
+
+      .button-primary,
+      .button-secondary {
+        width: 100%;
+      }
+    }
+  }
+}

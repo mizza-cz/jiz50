@@ -1,0 +1,56 @@
+<div
+  class="modal fade giftVoucherRecap"
+  id="gift-recap"
+  tabindex="-1"
+  aria-labelledby="gift-recap-title"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-lg-8 p-6">
+      <button type="button" class="giftVoucherRecap__close" data-bs-dismiss="modal" aria-label="Zavřít">
+        <img src="images/ico/close.svg" width="24" height="24" alt="" />
+      </button>
+      <h3 id="gift-recap-title">Rekapitulace objednávky</h3>
+
+      <dl>
+        <div>
+          <dt class="formField__label">Závod</dt>
+          <dd class="fw-medium" data-recap="race"></dd>
+        </div>
+        <div>
+          <dt class="formField__label">Obdarovaný</dt>
+          <dd class="fw-medium" data-recap="recipient"></dd>
+        </div>
+        <div>
+          <dt class="formField__label">Vzkaz na poukaz</dt>
+          <dd class="fw-medium" data-recap="message"></dd>
+        </div>
+        <div>
+          <dt class="formField__label">Nakupující</dt>
+          <dd class="fw-medium" data-recap="buyer"></dd>
+        </div>
+        <div>
+          <dt class="formField__label">E-mail</dt>
+          <dd class="fw-medium" data-recap="email"></dd>
+        </div>
+        <div>
+          <dt class="formField__label">Telefon</dt>
+          <dd class="fw-medium" data-recap="phone"></dd>
+        </div>
+        <div class="giftVoucherRecap__total">
+          <dt>Celkem k úhradě</dt>
+          <dd data-recap="price"></dd>
+        </div>
+      </dl>
+
+      <div class="giftVoucherRecap__actions">
+        <button type="button" class="button-primary bg-accent" id="gift-confirm">
+          Potvrdit a zaplatit
+        </button>
+        <button type="button" class="button-secondary" data-bs-dismiss="modal">
+          Upravit
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

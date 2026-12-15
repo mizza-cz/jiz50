@@ -15,7 +15,7 @@
       </p>
 
       <h5>Dostal jsi startovné jako dárek?</h5>
-      <a href="#" class="button-primary py-2 mt-4"> Zaregistruj se zde </a>
+      <a href="#" class="button-primary py-2 mt-4 bg-accent"> Zaregistruj se zde </a>
     </div>
 
     <div class="giftVoucher__order">
@@ -34,11 +34,13 @@
             class="js-select"
             name="race"
             data-placeholder="Vyberte závod"
+            aria-label="Vyberte závod"
+            required
           >
             <option></option>
-            <option value="50">Jizerská 50 | 2026</option>
-            <option value="25">Jizerská 25 | 2026</option>
-            <option value="10">Jizerská 10 | 2026</option>
+            <option value="50" data-price="2 359 Kč">Jizerská 50 | 2026</option>
+            <option value="25" data-price="2 359 Kč">Jizerská 25 | 2026</option>
+            <option value="10" data-price="1 900 Kč">Jizerská 10 | 2026</option>
           </select>
         </div>
 
@@ -87,19 +89,31 @@
               name="message"
               type="text"
               maxlength="40"
+              aria-describedby="gift-message-hint"
             />
+          </div>
+          <div class="formField__message" id="gift-message-hint">
+            Nevkládejte do vzkazu emotikony. Na poukazu se nemusí zobrazit správně.
           </div>
         </div>
 
-        <div class="formField formField--error">
-          <label class="formField__label" for="gift-email"> Váš E-mail </label>
+        <div class="formField">
+          <label class="formField__label" for="gift-email">Váš e-mail</label>
 
           <div class="formField__control">
-            <input class="formField__input" id="gift-email" type="email" />
+            <input
+              class="formField__input"
+              id="gift-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              aria-describedby="gift-email-error"
+              required
+            />
           </div>
 
-          <div class="formField__message formField__message--error">
-            Tady se objeví chybová hláška
+          <div class="formField__message formField__message--error" id="gift-email-error" hidden>
+            Zadejte platnou e-mailovou adresu.
           </div>
         </div>
 
@@ -135,6 +149,8 @@
         <button
           class="button-primary py-2 w-100 justify-content-center bg-accent"
           type="submit"
+          aria-haspopup="dialog"
+          aria-controls="gift-recap"
         >
           Objednat
         </button>

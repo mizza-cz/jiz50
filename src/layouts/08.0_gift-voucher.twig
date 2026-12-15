@@ -15,4 +15,62 @@
   </div>
 </section>
 
-{% include "@components/giftVoucher/giftVoucher.twig" %} {% endblock %}
+{% include "@components/giftVoucher/giftVoucher.twig" %}
+{% include "@components/giftVoucher/giftVoucherRecap.twig" %}
+
+{# Pouze pro statickou ukázku. Cenu a platbu na webu řeší server. #}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const form = document.querySelector(".giftVoucherForm");
+    const recap = document.getElementById("gift-recap");
+    const modal = bootstrap.Modal.getOrCreateInstance(recap);
+    const email = form.elements.email;
+    const notice = document.createElement("p");
+    notice.setAttribute("role", "status");
+    notice.className = "mt-4";
+    notice.hidden = true;
+    recap.querySelector(".modal-content").appendChild(notice);
+
+    function validateEmail() {
+      const invalid = !email.validity.valid;
+      email.closest(".formField").classList.toggle("formField--error", invalid);
+      document.getElementById("gift-email-error").hidden = !invalid;
+      email.setAttribute("aria-invalid", String(invalid));
+    }
+
+    email.addEventListener("blur", validateEmail);
+    email.addEventListener("invalid", function (event) {
+      event.preventDefault();
+      validateEmail();
+      if (form.querySelector(":invalid") === email) email.focus();
+    });
+    email.addEventListener("input", function () {
+      if (email.getAttribute("aria-invalid") === "true") validateEmail();
+    });
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const values = new FormData(form);
+      const race = form.elements.race.selectedOptions[0];
+      values.set("race", race.textContent);
+      values.set("price", race.dataset.price);
+
+      recap.querySelectorAll("[data-recap]").forEach(function (field) {
+        field.textContent = values.get(field.dataset.recap).trim() || "Neuvedeno";
+      });
+      notice.hidden = true;
+      modal.show();
+    });
+
+    recap.addEventListener("hidden.bs.modal", function () {
+      form.querySelector('[type="submit"]').focus();
+    });
+
+    document.getElementById("gift-confirm").addEventListener("click", function () {
+      notice.hidden = false;
+      notice.textContent = "Toto je ukázka. Objednávka nebyla odeslána a platba neproběhla.";
+      notice.scrollIntoView({ block: "nearest" });
+    });
+  });
+</script>
+{% endblock %}
