@@ -1,49 +1,23 @@
-const startListFilterButton = document.querySelector(
-  ".js-startlist-filter"
-);
+const startListFilterButton = document.querySelector(".js-startlist-filter");
+const startListFilterClose = document.querySelector(".js-startlist-filter-close");
+const startListMobileFilter = document.querySelector(".js-startlist-mobile-filter");
 
-const startListFilterClose = document.querySelector(
-  ".js-startlist-filter-close"
-);
+if (startListFilterButton && startListMobileFilter && startListFilterClose) {
+  const desktop = window.matchMedia("(min-width: 62em)");
 
-const startListMobileFilter = document.querySelector(
-  ".js-startlist-mobile-filter"
-);
+  function setFilterOpen(open) {
+    startListMobileFilter.classList.toggle("is-open", open);
+    startListMobileFilter.setAttribute("aria-hidden", String(!open));
+    startListFilterButton.setAttribute("aria-expanded", String(open));
+    document.body.style.overflow = open ? "hidden" : "";
+  }
 
-if (startListFilterButton && startListMobileFilter) {
-  startListFilterButton.addEventListener("click", function () {
-    startListMobileFilter.classList.add("is-open");
+  startListFilterButton.addEventListener("click", () => setFilterOpen(true));
+  startListFilterClose.addEventListener("click", () => setFilterOpen(false));
 
-    startListMobileFilter.setAttribute(
-      "aria-hidden",
-      "false"
-    );
-
-    startListFilterButton.setAttribute(
-      "aria-expanded",
-      "true"
-    );
-
-    document.body.style.overflow = "hidden";
-  });
-}
-
-if (startListFilterClose && startListMobileFilter) {
-  startListFilterClose.addEventListener("click", function () {
-    startListMobileFilter.classList.remove("is-open");
-
-    startListMobileFilter.setAttribute(
-      "aria-hidden",
-      "true"
-    );
-
-    if (startListFilterButton) {
-      startListFilterButton.setAttribute(
-        "aria-expanded",
-        "false"
-      );
+  desktop.addEventListener("change", function (event) {
+    if (event.matches && startListMobileFilter.classList.contains("is-open")) {
+      setFilterOpen(false);
     }
-
-    document.body.style.overflow = "";
   });
 }

@@ -1,0 +1,16 @@
+<article class="relayTeam">
+  {% if team.logo %}
+  <div class="relayTeam__logo">
+    <img src="{{ team.logo }}" alt="" width="160" loading="lazy" />
+  </div>
+  {% endif %}
+  <h2 class="h4 relayTeam__title">
+    <span class="relayTeam__number">{{ team.number }}</span>
+    {{ team.name }}
+  </h2>
+  <ul class="relayTeam__members">
+    {% for member in team.members %}
+    <li>{{ member }}{% if loop.index == team.captain %} (kapitán){% endif %}</li>
+    {% endfor %}
+  </ul>
+</article>

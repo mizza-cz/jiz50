@@ -1,0 +1,58 @@
+{% extends "@components/base/base.twig" %}
+{% set title = "04.1_start-list-relay" %}
+
+{% block main %}
+{% set pageHeading = "Firemní štafety" %}
+<h1 class="visually-hidden d-lg-none">{{ pageHeading }}</h1>
+
+<section
+  class="subpageHero d-lg-flex d-none"
+  style="background-image: url('images/content/archive.png')"
+>
+  <div class="container">
+    <div class="subpageHero__content">
+      <h1 class="h1 mb-4">{{ pageHeading }}</h1>
+      <div class="subtitle-primary">Startovní listina</div>
+    </div>
+  </div>
+</section>
+
+{% set teams = [
+  {
+    number: 101, name: "Skupina ČEZ", logo: "images/content/partners/p-1.png",
+    members: ["Jan Novák", "Petra Dvořáková", "Jiří Procházka", "Lenka Černá"], captain: 1
+  },
+  {
+    number: 102, name: "T-Mobile", logo: "images/content/partners/p-2.png",
+    members: ["Lukáš Bartoš", "Anna Novotná", "Daniel Král", "Tomáš Hájek"], captain: 3
+  },
+  {
+    number: 103, name: "ORLEN", logo: "images/content/partners/p-3.png",
+    members: ["Eva Kučerová", "Filip Beneš", "Jakub Havel", "Adam Veselý"], captain: 2
+  },
+  {
+    number: 104, name: "VINCI Construction", logo: "images/content/partners/p-4.png",
+    members: ["Martin Šimek", "Hana Malá", "Pavel Jelínek", "David Vlček"], captain: 4
+  },
+  {
+    number: 105, name: "Dr. Max", logo: "images/content/partners/p-5.png",
+    members: ["Petr Svoboda", "Klára Šťastná", "Vojtěch Urban", "Jana Holá"], captain: 1
+  },
+  {
+    number: 106, name: "České Radiokomunikace", logo: "images/content/partners/p-6.png",
+    members: ["Ondřej Pospíšil", "Michal Růžička", "Barbora Krátká", "Marek Polák"], captain: 2
+  }
+] %}
+
+<div class="startList">
+  <div class="container">
+    <div class="row g-6">
+      {% for team in teams %}
+      <div class="col-xl-4 col-md-6">
+        {% include "@components/relayTeam/relayTeam.twig" %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

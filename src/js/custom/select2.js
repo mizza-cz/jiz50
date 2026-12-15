@@ -5,6 +5,8 @@ if (
   $(".js-select").each(function () {
     const select = $(this);
     const isMultiple = this.multiple;
+    const isTags = select.data("tags") === true;
+    const noResults = select.attr("data-no-results");
 
     select.select2({
       width: "100%",
@@ -12,6 +14,7 @@ if (
       closeOnSelect: !isMultiple,
       allowClear: false,
       minimumResultsForSearch: Infinity,
+      ...(noResults && { language: { noResults: () => noResults } }),
 
       templateResult: function (option) {
         if (!option.id) {
@@ -76,9 +79,8 @@ if (
      * Dropdown search pro multiple
      */
     select.on("select2:open", function () {
-      const dropdown = document.querySelector(
-        ".select2-container--open .select2-dropdown"
-      );
+      const select2 = select.data("select2");
+      const dropdown = select2.$dropdown.find(".select2-dropdown")[0];
 
       if (!dropdown) {
         return;
@@ -108,6 +110,11 @@ if (
           select.data("placeholder") ||
           "Začněte psát";
 
+        searchInput.setAttribute(
+          "aria-label",
+          select.data("placeholder") || searchInput.placeholder
+        );
+
         searchField.appendChild(searchIcon);
         searchField.appendChild(searchInput);
 
@@ -116,16 +123,31 @@ if (
         dropdown.insertBefore(searchWrap, dropdown.firstChild);
 
         searchInput.addEventListener("input", function () {
-          const select2 = select.data("select2");
-
-          if (!select2) {
-            return;
-          }
-
-          select2.trigger("query", {
-            term: this.value,
-          });
+          select2.trigger("query", { term: this.value });
         });
+
+        if (isTags) {
+          searchInput.addEventListener("keydown", function (event) {
+            if (event.isComposing || event.keyCode === 229) return;
+
+            // Select2 zpracuje výběr i návrat fokusu do původního pole.
+            if (["Enter", "ArrowUp", "ArrowDown", "Escape"].includes(event.key)) {
+              event.preventDefault();
+              if (event.key === "Enter" && !this.value.trim()) return;
+              selectionSearch.trigger(
+                $.Event("keydown", { which: event.which })
+              );
+            }
+          });
+
+          select.on("select2:select", function () {
+            searchInput.value = "";
+            if (select2.isOpen()) {
+              select2.trigger("query", { term: "" });
+              searchInput.focus();
+            }
+          });
+        }
       }
 
       const searchInput = searchWrap.querySelector(

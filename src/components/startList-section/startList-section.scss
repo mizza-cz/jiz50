@@ -125,7 +125,7 @@
 }
 
 .startList__filterButton {
-  display: none;
+  display: flex;
   align-items: center;
   justify-content: center;
   flex: 0 0 auto;
@@ -146,10 +146,6 @@
     height: 24px;
 
     object-fit: contain;
-  }
-
-  @include media-breakpoint-down(md) {
-    display: flex;
   }
 }
 
