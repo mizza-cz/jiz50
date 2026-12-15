@@ -101,19 +101,15 @@
   overflow: hidden;
   border: 1px solid var(--color-icon-tertiary);
   border-radius: 6px;
-  background: var(--color-white);
+  background: linear-gradient(
+    90deg,
+    var(--color-tertiary) var(--progress, 0%),
+    var(--color-white) var(--progress, 0%)
+  );
 
   // Starší šablony stále obsahují statický obrázek.
   > img {
     display: none;
-  }
-
-  &::before {
-    content: "";
-    display: block;
-    width: clamp(0%, var(--progress, 0%), 100%);
-    height: 100%;
-    background: var(--color-tertiary);
   }
 
   // Šachovnicový okraj podle původního SVG.
