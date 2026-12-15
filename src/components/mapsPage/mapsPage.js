@@ -1,7 +1,11 @@
-const routeMapElement = document.querySelector(".js-route-map");
+document.querySelectorAll(".js-route-map").forEach(loadRouteMap);
 
-if (routeMapElement && typeof L !== "undefined") {
-  fetch("files/maps/j50.gpx")
+function loadRouteMap(routeMapElement) {
+  const gpxUrl = (routeMapElement.dataset.gpx || "").trim();
+  const config = window.J50 || {};
+  if (!gpxUrl || typeof L === "undefined") return;
+
+  return fetch(gpxUrl)
     .then(function (response) {
       if (!response.ok) {
         throw new Error("GPX HTTP error: " + response.status);
@@ -10,34 +14,19 @@ if (routeMapElement && typeof L !== "undefined") {
       return response.text();
     })
     .then(function (gpxDocument) {
-      initRouteMap(gpxDocument);
+      initRouteMap(routeMapElement, gpxDocument, config);
     })
     .catch(function (error) {
       console.error("GPX load error:", error);
     });
 }
 
-function initRouteMap(gpxDocument) {
-  const API_KEY = "HUMp4IBM7-A3BE-euIBdY0_SovFkS6Ce90fl8MbI37c";
+function initRouteMap(routeMapElement, gpxDocument, config) {
+  const assetsPath = config.assetsPath || "";
 
-  const MAP_ID = routeMapElement.id;
-
-  function computePopupWidth(mapW, mapH) {
-    const el = document.getElementById(MAP_ID);
-
-    const w =
-      typeof mapW === "number" && !isNaN(mapW)
-        ? mapW
-        : el
-        ? el.clientWidth
-        : window.innerWidth;
-
-    const h =
-      typeof mapH === "number" && !isNaN(mapH)
-        ? mapH
-        : el
-        ? el.clientHeight
-        : window.innerHeight;
+  function computePopupWidth() {
+    const w = routeMapElement.clientWidth;
+    const h = routeMapElement.clientHeight;
 
     if (!h || isNaN(h)) {
       return 320;
@@ -80,7 +69,9 @@ function initRouteMap(gpxDocument) {
     } catch (e) {}
   }
 
-  const arrowElement = document.querySelector("#route-map-arrow");
+  const arrowElement = routeMapElement.parentElement.querySelector(
+    ".js-route-map-arrow, #route-map-arrow"
+  );
 
   const icons = {
     circle: L.DivIcon.extend({
@@ -93,91 +84,91 @@ function initRouteMap(gpxDocument) {
 
     refresh: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit.png",
+        iconUrl: assetsPath + "images/content/map/enervit.png",
         iconAnchor: [6, 6],
       },
     }),
 
     refresh_top: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit_top.png",
+        iconUrl: assetsPath + "images/content/map/enervit_top.png",
         iconAnchor: [6, 19],
       },
     }),
 
     refresh_left: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit_left.png",
+        iconUrl: assetsPath + "images/content/map/enervit_left.png",
         iconAnchor: [68, 6],
       },
     }),
 
     refresh_topleft: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit_topleft.png",
+        iconUrl: assetsPath + "images/content/map/enervit_topleft.png",
         iconAnchor: [68, 19],
       },
     }),
 
     refreshwax: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit-swix.png",
+        iconUrl: assetsPath + "images/content/map/enervit-swix.png",
         iconAnchor: [6, 6],
       },
     }),
 
     refreshwax_top: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit-swix_top.png",
+        iconUrl: assetsPath + "images/content/map/enervit-swix_top.png",
         iconAnchor: [6, 19],
       },
     }),
 
     refreshwax_left: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit-swix_left.png",
+        iconUrl: assetsPath + "images/content/map/enervit-swix_left.png",
         iconAnchor: [118, 6],
       },
     }),
 
     refreshwax_topleft: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/enervit-swix_topleft.png",
+        iconUrl: assetsPath + "images/content/map/enervit-swix_topleft.png",
         iconAnchor: [118, 19],
       },
     }),
 
     dr_max_topright: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/dr-max-right.png",
+        iconUrl: assetsPath + "images/content/map/dr-max-right.png",
         iconAnchor: [68, 6],
       },
     }),
 
     dr_max_topleft: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/dr-max-left.png",
+        iconUrl: assetsPath + "images/content/map/dr-max-left.png",
         iconAnchor: [6, 6],
       },
     }),
 
     orlen: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/orlen_bottom.png",
+        iconUrl: assetsPath + "images/content/map/orlen_bottom.png",
         iconAnchor: [68, 6],
       },
     }),
 
     ceska_mincovna: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/ceska_mincovna_bottom_right.png",
+        iconUrl: assetsPath + "images/content/map/ceska_mincovna_bottom_right.png",
         iconAnchor: [66, 70],
       },
     }),
 
     cez: L.Icon.extend({
       options: {
-        iconUrl: "images/content/map/cez_topright.png",
+        iconUrl: assetsPath + "images/content/map/cez_topright.png",
         iconAnchor: [68, 19],
       },
     }),
@@ -191,7 +182,7 @@ function initRouteMap(gpxDocument) {
     }),
   };
 
-  const map = L.map(MAP_ID, {
+  const map = L.map(routeMapElement, {
     gestureHandling: true,
     zoomControl: false,
     fullscreenControl: true,
@@ -203,55 +194,53 @@ function initRouteMap(gpxDocument) {
 
   map.setView([49.85, 15.5], 7);
 
-  const TILE_URL =
-    "https://api.mapy.cz/v1/maptiles/winter/256/{z}/{x}/{y}?apikey=" + API_KEY;
-
-  L.tileLayer(TILE_URL, {
-    minZoom: 6,
-    maxZoom: 19,
-    attribution:
-      '<a href="https://api.mapy.cz/copyright" target="_blank">&copy; Seznam.cz a.s. a další</a>',
-  }).addTo(map);
-
   L.control
     .zoom({
       position: "topright",
     })
     .addTo(map);
 
-  const LogoControl = L.Control.extend({
-    options: {
-      position: "bottomleft",
-    },
+  // Static previews can display the GPX route without Mapy tiles.
+  if (config.mapyApiKey) {
+    const TILE_URL =
+      "https://api.mapy.cz/v1/maptiles/winter/256/{z}/{x}/{y}?apikey=" +
+      encodeURIComponent(config.mapyApiKey);
 
-    onAdd: function () {
-      const container = L.DomUtil.create("div");
+    L.tileLayer(TILE_URL, {
+      minZoom: 6,
+      maxZoom: 19,
+      attribution:
+        '<a href="https://api.mapy.cz/copyright" target="_blank">&copy; Seznam.cz a.s. a další</a>',
+    }).addTo(map);
 
-      const link = L.DomUtil.create("a", "", container);
+    const LogoControl = L.Control.extend({
+      options: {
+        position: "bottomleft",
+      },
 
-      link.setAttribute("href", "https://mapy.cz/");
+      onAdd: function () {
+        const container = L.DomUtil.create("div");
 
-      link.setAttribute("target", "_blank");
+        const link = L.DomUtil.create("a", "", container);
 
-      link.innerHTML =
-        '<img src="https://api.mapy.cz/img/api/logo.svg" alt="Mapy.cz">';
+        link.setAttribute("href", "https://mapy.cz/");
 
-      L.DomEvent.disableClickPropagation(link);
+        link.setAttribute("target", "_blank");
 
-      return container;
-    },
-  });
+        link.innerHTML =
+          '<img src="https://api.mapy.cz/img/api/logo.svg" alt="Mapy.cz">';
 
-  new LogoControl().addTo(map);
+        L.DomEvent.disableClickPropagation(link);
+
+        return container;
+      },
+    });
+
+    new LogoControl().addTo(map);
+  }
 
   map.on("popupopen", function (e) {
-    const mapEl = document.getElementById(MAP_ID);
-
-    const mapW = mapEl ? mapEl.clientWidth : window.innerWidth;
-
-    const mapH = mapEl ? mapEl.clientHeight : window.innerHeight;
-
-    const desired = computePopupWidth(mapW, mapH);
+    const desired = computePopupWidth();
 
     applyPopupWidth(e.popup, desired);
 
@@ -326,13 +315,7 @@ function initRouteMap(gpxDocument) {
     const popup = e.point.getPopup();
 
     if (popup) {
-      const mapEl = document.getElementById(MAP_ID);
-
-      const mapW = mapEl ? mapEl.clientWidth : window.innerWidth;
-
-      const mapH = mapEl ? mapEl.clientHeight : window.innerHeight;
-
-      const desired = computePopupWidth(mapW, mapH);
+      const desired = computePopupWidth();
 
       popup.options.maxWidth = desired;
 
@@ -341,8 +324,6 @@ function initRouteMap(gpxDocument) {
   });
 
   gpx.on("loaded", function () {
-    console.log("GPX LOADED");
-
     const bounds = gpx.getBounds();
 
     if (bounds && bounds.isValid()) {
