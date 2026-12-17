@@ -49,7 +49,8 @@
 "2:32:23" }, { place: "2", number: "21", name: "Johanes Tjelle", country:
 "Norsko", startTime: "02:05:55", kneipa: "0:30:56", jizerka: "0:58:09", smedava:
 "1:23:37", hrebinek: "1:40:07", categoryPlace: "1.", category: "M39", time:
-"2:32:23" } ] %}
+"2:32:23" } ] %} {% set clubs = [ { id: 1, name: "Sparta" }, { id: 2, name:
+"Kometa" }, { id: 3, name: "Slavia" } ] %}
 
 <section class="resultsPage">
   <div class="container">
@@ -58,62 +59,92 @@
 
     <div class="d-none d-lg-block">
       <form class="resultsPage__filters">
-        <div class="resultsPage__filters-top">
-          <div class="formSelect">
-            <select class="js-select" name="race" data-placeholder="Závod">
-              <option></option>
-              <option value="j50" selected>Jizerská 50</option>
-              <option value="j25">Jizerská 25</option>
-              <option value="b30">Bedřichovská 30</option>
-              <option value="j17">Jizerská 17</option>
-            </select>
-          </div>
-
-          <div class="formSelect">
-            <select class="js-select" name="year" data-placeholder="Ročník">
-              <option></option>
-              <option value="2026">2026</option>
-              <option value="2025">2025</option>
-              <option value="2024">2024</option>
-            </select>
-          </div>
-
-          <div class="formSelect">
-            <select
-              class="js-select"
-              name="category"
-              data-placeholder="Věková kategorie"
-            >
-              <option></option>
-              <option value="m39">M39</option>
-              <option value="m49">M49</option>
-              <option value="m59">M59</option>
-            </select>
-          </div>
-
-          <div class="formSelect">
-            <select class="js-select" name="gender" data-placeholder="Pohlaví">
-              <option></option>
-              <option value="male">Muži</option>
-              <option value="female">Ženy</option>
-            </select>
-          </div>
-          <div class="formSelect formSelect--multiple w-100">
-            <select
-              class="js-select"
-              name="runners[]"
-              multiple
-              data-placeholder="Hledat závodníka"
-              data-search-placeholder="Začněte psát jméno"
-            >
-              <option value="1">Johanes Tjelle</option>
-              <option value="2">Kasper Stadaas</option>
-              <option value="3">Andreas Nygaard</option>
-              <option value="4">Emil Persson</option>
-              <option value="5">Petter Northug</option>
-              <option value="6">Martin Jakš</option>
-              <option value="7">Jiří Ročárek</option>
-            </select>
+        <div class="resultsPage__filters-top w-100">
+          <div class="row g-2">
+            <div class="col-lg-6 col-xl-3">
+              <div class="formSelect formSelect--fluid">
+                <select class="js-select" name="race" data-placeholder="Závod">
+                  <option></option>
+                  <option value="j50" selected>Jizerská 50</option>
+                  <option value="j25">Jizerská 25</option>
+                  <option value="b30">Bedřichovská 30</option>
+                  <option value="j17">Jizerská 17</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-lg-6 col-xl-3">
+              <div class="formSelect formSelect--fluid">
+                <select class="js-select" name="year" data-placeholder="Ročník">
+                  <option></option>
+                  <option value="2026">2026</option>
+                  <option value="2025">2025</option>
+                  <option value="2024">2024</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-lg-6 col-xl-3">
+              <div class="formSelect formSelect--fluid">
+                <select
+                  class="js-select"
+                  name="category"
+                  data-placeholder="Věková kategorie"
+                >
+                  <option></option>
+                  <option value="m39">M39</option>
+                  <option value="m49">M49</option>
+                  <option value="m59">M59</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-lg-6 col-xl-3">
+              <div class="formSelect formSelect--fluid">
+                <select
+                  class="js-select"
+                  name="gender"
+                  data-placeholder="Pohlaví"
+                >
+                  <option></option>
+                  <option value="male">Muži</option>
+                  <option value="female">Ženy</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="formSelect formSelect--multiple formSelect--fluid">
+                <select
+                  class="js-select"
+                  name="runners[]"
+                  multiple
+                  data-placeholder="Hledat závodníka"
+                  data-search-placeholder="Začněte psát jméno"
+                >
+                  <option value="1">Johanes Tjelle</option>
+                  <option value="2">Kasper Stadaas</option>
+                  <option value="3">Andreas Nygaard</option>
+                  <option value="4">Emil Persson</option>
+                  <option value="5">Petter Northug</option>
+                  <option value="6">Martin Jakš</option>
+                  <option value="7">Jiří Ročárek</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="formSelect formSelect--multiple formSelect--fluid">
+                <select
+                  class="js-select"
+                  name="clubs[]"
+                  multiple
+                  aria-label="Hledat klub"
+                  data-placeholder="Hledat klub"
+                  data-search-placeholder="Začněte psát název klubu"
+                  data-no-results="Žádný klub nenalezen."
+                >
+                  {% for club in clubs %}
+                  <option value="{{ club.id }}">{{ club.name }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -317,6 +348,25 @@
           </div>
         </div>
 
+        <div class="resultsPage__mobileSearch">
+          <div class="formSelect formSelect--multiple formSelect--fluid">
+            <select
+              class="js-select"
+              name="clubs[]"
+              form="results-mobile-filter-form"
+              multiple
+              aria-label="Hledat klub"
+              data-placeholder="Hledat klub"
+              data-search-placeholder="Začněte psát název klubu"
+              data-no-results="Žádný klub nenalezen."
+            >
+              {% for club in clubs %}
+              <option value="{{ club.id }}">{{ club.name }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+
         <div class="resultsPage__mobileControls">
           <div class="formSelect formSelect--fluid">
             <select
@@ -428,7 +478,7 @@
           </button>
         </div>
 
-        <form class="resultsPageFilter__form">
+        <form class="resultsPageFilter__form" id="results-mobile-filter-form">
           <div class="resultsPageFilter__body">
             <div class="resultsPageFilter__group">
               <h3 class="resultsPageFilter__title">Ročník</h3>
