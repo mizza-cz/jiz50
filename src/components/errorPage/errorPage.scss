@@ -1,0 +1,55 @@
+.errorPage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(640px, 85svh, 900px);
+  padding: 132px 0 72px;
+  background-color: var(--color-primary-light);
+  background-position: 64% 60px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: var(--color-white);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 32, 55, 0.96), rgba(0, 32, 55, 0.72) 40%, rgba(0, 32, 55, 0.04) 76%),
+      linear-gradient(0deg, var(--color-primary), transparent 25%);
+  }
+
+  &__content {
+    position: relative;
+    max-width: 580px;
+
+    p {
+      max-width: 440px;
+      margin: 16px 0 32px;
+    }
+  }
+
+  &__code {
+    display: block;
+    margin: 0 0 20px -0.04em;
+    font-size: clamp(112px, 14vw, 212px);
+    line-height: 0.9;
+    font-weight: 800;
+    letter-spacing: -0.065em;
+  }
+
+  @include media-breakpoint-down(lg) {
+    align-items: flex-end;
+    min-height: clamp(540px, 82svh, 700px);
+    padding: 184px 0 48px;
+    background-position: 82% 60px;
+
+    &::before {
+      background: linear-gradient(0deg, var(--color-primary) 3%, rgba(0, 32, 55, 0.85) 35%, transparent 85%);
+    }
+
+    &__content p {
+      margin: 12px 0 24px;
+      max-width: 360px;
+    }
+  }
+}

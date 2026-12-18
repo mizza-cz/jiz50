@@ -1,0 +1,181 @@
+{% extends "@components/base/base.twig" %}
+{% set title = "Partneři" %}
+
+{% block main %}
+<section class="subpageHero d-none d-lg-flex" style="background-image: url('images/content/archive.png')">
+  <div class="container">
+    <div class="subpageHero__content">
+      <h1 class="h1 mb-4">{{ title }}</h1>
+    </div>
+  </div>
+</section>
+<h1 class="visually-hidden d-lg-none">{{ title }}</h1>
+
+{% set partnerGroups = [
+  {
+    title: "Generální partner",
+    layout: "lead",
+    eager: true,
+    items: [
+      { name: "ČEZ", href: "http://www.cez.cz/", logo: "cez.svg" }
+    ]
+  },
+  {
+    title: "Prémiový partner",
+    layout: "lead",
+    eager: true,
+    items: [
+      { name: "T-Mobile", href: "https://www.t-mobile.cz/osobni", logo: "t-mobile.svg" }
+    ]
+  },
+  {
+    title: "Hlavní partneři",
+    eager: true,
+    items: [
+      { name: "ORLEN", href: "https://www.orlenbenzina.cz/", logo: "orlen.png" },
+      { name: "VINCI Construction", href: "https://www.vinci-construction.cz/", logo: "vinci-construction.png" },
+      { name: "Dr. Max", href: "https://www.drmax.cz/", logo: "dr-max.svg" },
+      { name: "České Radiokomunikace", href: "https://www.cra.cz/", logo: "ceske-radiokomunikace.svg" },
+      { name: "VW užitkové vozy", href: "https://www.vw-uzitkove.cz/", logo: "vw-uzitkove-vozy.svg" },
+      { name: "Generali Investments", href: "https://www.generali-investments.cz/", logo: "generali-investments.svg" }
+    ]
+  },
+  {
+    title: "Generální mediální partner",
+    layout: "half",
+    items: [
+      { name: "Česká televize", href: "https://sport.ceskatelevize.cz/", logo: "ceska-televize.svg" }
+    ]
+  },
+  {
+    title: "Hlavní mediální partner",
+    layout: "half",
+    items: [
+      { name: "Evropa 2", href: "https://www.evropa2.cz/", logo: "evropa2.svg" },
+      { name: "Sport", href: "https://isport.blesk.cz/", logo: "sport.png" }
+    ]
+  },
+  {
+    title: "Hlavní institucionální partneři",
+    items: [
+      { name: "NSA", href: "https://agenturasport.cz/", logo: "nsa.png" },
+      { name: "SLČR", href: "https://www.czech-ski.com/", logo: "slcr.svg" },
+      { name: "Liberecký kraj", href: "https://www.kraj-lbc.cz/", logo: "liberecky-kraj.svg" },
+      { name: "#VisitCzechRepublic", href: "https://www.visitczechrepublic.com/en-US", logo: "visitczechrepublic.png" },
+      { name: "Ministerstvo pro místní rozvoj", href: "https://www.mmr.cz/cs/uvod", logo: "ministerstvo-pro-mistni-rozvoj.svg" }
+    ]
+  },
+  {
+    title: "Oficiální partneři",
+    layout: "half",
+    items: [
+      { name: "Česká mincovna", href: "https://ceskamincovna.cz/", logo: "ceska-mincovna.png" },
+      { name: "SWIX", href: "https://www.swix.cz/", logo: "swix.png" },
+      { name: "Intersport", href: "https://www.intersport.cz/", logo: "intersport.jpg" }
+    ]
+  },
+  {
+    title: "VIP catering partner",
+    layout: "half",
+    items: [
+      { name: "Delirest", href: "https://www.delirest.cz/", logo: "delirest.png" }
+    ]
+  },
+  {
+    title: "Institucionální partner",
+    items: [
+      { name: "Liberec", href: "https://www.liberec.cz/cz/obcan/", logo: "liberec.svg" },
+      { name: "Jablonec nad Nisou", href: "https://www.mestojablonec.cz/", logo: "jablonec-nad-nisou.svg" },
+      { name: "Frýdlant", href: "https://www.mesto-frydlant.cz/", logo: "frydlant.png" },
+      { name: "Obec Bedřichov", href: "https://www.bedrichov.cz/", logo: "obec-bedrichov.svg" }
+    ]
+  },
+  {
+    title: "Partneři",
+    items: [
+      { name: "Enervit", href: "https://enervit.cz/collections/jizerska-50", logo: "enervit.svg" },
+      { name: "Ahrend", href: "https://www.ahrend.com/", logo: "ahrend.png" },
+      { name: "Madhus", href: "https://www.sprint.cz/", logo: "madhus.svg" },
+      { name: "Kama", href: "https://www.kama.cz/", logo: "kama.svg" },
+      { name: "DSV", href: "https://www.dsv.com/cs-cz/", logo: "dsv.png" },
+      { name: "Nisa", href: "https://www.nisaliberec.cz/", logo: "nisa.svg" },
+      { name: "Asklepion", href: "https://www.asklepion.cz/", logo: "asklepion.svg" },
+      { name: "Crystalex", href: "https://www.crystalex.cz/", logo: "crystalex.png" },
+      { name: "Lasvit", href: "https://www.lasvit.com/", logo: "lasvit.svg" },
+      { name: "Bliz", href: "https://www.streetstore.cz/collections/all", logo: "bliz.png" }
+    ]
+  },
+  {
+    title: "Pořadatel",
+    layout: "third",
+    items: [
+      { name: "SkiKlub", href: "https://jiz50.cz/", logo: "skiklub.svg" }
+    ]
+  },
+  {
+    title: "Spolupořadatel",
+    layout: "third",
+    items: [
+      { name: "Asociace sportu pro radost", href: "https://www.skitourklub.cz/", logo: "asociace-sportu-pro-radost.png" }
+    ]
+  },
+  {
+    title: "Marketingový partner",
+    layout: "third",
+    items: [
+      { name: "Raul", href: "https://raul.cz/", logo: "raul.svg" }
+    ]
+  },
+  {
+    title: "Oficiální dodavatelé",
+    items: [
+      { name: "Jizerská o.p.s.", href: "https://www.jizerskaops.cz/", logo: "jizerska-o-p-s.svg" },
+      { name: "Svijany pivovar", href: "https://www.pivovarsvijany.cz/", logo: "svijany-pivovar.png" },
+      { name: "FCC", href: "https://www.fcc-group.eu/ceska-republika/uvod", logo: "fcc.jpg" },
+      { name: "Johnny Servis", href: "http://www.johnnyservis.cz/", logo: "johnny-servis.svg" },
+      { name: "PERI", href: "https://www.peri.cz/", logo: "peri.png" },
+      { name: "ČHMÚ", href: "https://www.chmi.cz/", logo: "chmu.svg" },
+      { name: "Pacovis", href: "https://www.pacovis.cz/", logo: "pacovis.png" },
+      { name: "EKO-KOM", href: "https://www.ekokom.cz/", logo: "eko-kom.jpg" },
+      { name: "Progres", href: "https://www.progres-lbc.cz/", logo: "progres.svg" },
+      { name: "Nilfisk", href: "https://www.nilfisk.com/cs-cz/", logo: "nilfisk.png" },
+      { name: "Coop", href: "https://www.skupina.coop/", logo: "coop.jpg" },
+      { name: "Romak Group", href: "https://www.romak.cz/cs/", logo: "romak-group.png" }
+    ]
+  },
+  {
+    title: "Mediální partneři",
+    items: [
+      { name: "Kudy z nudy", href: "https://www.kudyznudy.cz/", logo: "kudy-z-nudy.svg" },
+      { name: "RTM+", href: "http://www.rtmplus.cz/", logo: "rtm.svg" },
+      { name: "Liberecká drbna", href: "https://liberecka.drbna.cz/", logo: "liberecka-drbna.jpg" },
+      { name: "Nordic", href: "https://nordicmag.cz/", logo: "nordic.svg" },
+      { name: "A11", href: "https://www.a11.cz/", logo: "a11.svg" },
+      { name: "Týdeník Euro", href: "https://www.tydenikeuro.cz/", logo: "tydenik-euro.jpg" },
+      { name: "iLiberecko", href: "https://www.iliberecko.cz/", logo: "iliberecko.png" },
+      { name: "Sport in Art", href: "https://www.sportin.art/cs", logo: "sport-in-art.svg" }
+    ]
+  },
+  {
+    title: "Spolupracujeme",
+    items: [
+      { name: "Gymnathlon", href: "https://www.gymnathlon.cz/", logo: "gymnathlon.svg" },
+      { name: "ČHS", href: "https://www.horosvaz.cz/", logo: "chs.svg" },
+      { name: "SmartEmailing", href: "https://www.smartemailing.cz/", logo: "smartemailling.svg" },
+      { name: "Freelo", href: "https://www.freelo.io/cs", logo: "freelo.svg" },
+      { name: "Dobbiaco cortina", href: "https://www.dobbiacocortina.org/en/", logo: "dobbiaco-cortina.png" }
+    ]
+  },
+  {
+    title: "Součást sérií",
+    items: [
+      { name: "Worldloppet", href: "http://www.worldloppet.com/", logo: "worldloppet.png" },
+      { name: "Visma Ski Classic", href: "https://www.skiclassics.com/", logo: "visma-ski-classic.png" }
+    ]
+  }
+] %}
+
+{% include "@components/partnerList/partnerList.twig" %}
+{% endblock %}
+
+{% block partners %}{% endblock %}

@@ -48,9 +48,11 @@
         {% if flashes|length %}
         {% include "@components/flash/flash.twig" %}
         {% endif %}
-        {% block main %}{% endblock %} {% include
-        "@components/partners/partners.twig" %} {% include
-        "@components/pubs/pubs.twig" %}
+        {% block main %}{% endblock %}
+        {% block partners %}
+          {% include "@components/partners/partners.twig" %}
+        {% endblock %}
+        {% include "@components/pubs/pubs.twig" %}
       </main>
       {% include "@components/footer/footer.twig" %}
     </div>
